@@ -2,4 +2,4 @@
 <p>A few existing solutions are listed below :--
 <p> 1.	Lake Cleaning Machine
 <pre>It plucks the weed from the root and lays it on the ground.</pre>
-<p>![abc](i.ytimg.com/vi/obm2dwwPu_g/maxresdefault.jpg)
+<p>![](         repo4/maxresdefault.jpg       )
