@@ -44,14 +44,15 @@
 <tr>
     <td>6</td>
     <td>Sprocket</td>
-    <td>Smith</td> 
-    <td>50</td>
+    <td>Eight sprockets are used in the project n which four of them having same dimensions are mounted on the shaft of 
+   carrying belt with help of chain and the remaining four are used to drive the water wheel which is used to float the machine in water. </td> 
+    <td>http://ijsart.com/Content/PDFDocuments/IJSARTV3I1117780.pdf</td>
   </tr>
 <tr>
     <td>7</td>
     <td>Propeller</td>
-    <td>Smith</td> 
-    <td>50</td>
+    <td> It transmits power by converting rotational motion into thrust. A pressure difference is produced between the forward and rear surfaces of the airfoil-shaped blade, and a water is accelerated behind the blade.</td> 
+    <td>https://www.skyfilabs.com/project-ideas/water-cleaning-boat</td>
   </tr>
 <tr>
     <td>8</td>
