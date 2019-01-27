@@ -4,13 +4,13 @@
     <th>Components or parts used 
     <p>Electrical or Mechanical</th>
     <th>Mechanism or working principle identified </th> 
-    <th>links</th>
+    <th>Links</th>
   </tr>
   <tr>
     <td>1</td>
     <td>Motor</td>
     <td>It converts the electrical energy to mechanical energy. The motor powers a propeller, to steer a boat with an outboard motor, you simply tilt the whole motor casing so the propeller pushes the water away from it at an angle. </td> 
-    <td>50</td>
+    <td>[Motor](https://www.explainthatstuff.com/outboardmotors.html)</td>
   </tr>
   <tr>
     <td>2</td>
@@ -20,14 +20,14 @@
 <p>1) Increased Speed
 <p>2) Increased Force
 <p>3) Change Direction</td> 
-    <td>94</td>
+    <td>[Gear](https://en.wikipedia.org/wiki/Gear)</td>
   </tr>
 <tr>
     <td>3</td>
     <td>Chain</td>
     <td>It is a way of transmitting mechanical power from one place to another.
 <p> The power is conveyed by a roller chain, known as the drive chain, passing over a sprocket gear, with the teeth of the gear meshing with the holes in the links of the chain. The gear is turned, and this pulls the chain putting mechanical force. </td> 
-    <td>50</td>
+    <td>[Chain](http://ijsart.com/Content/PDFDocuments/IJSARTV3I1117780.pdf)</td>
   </tr>
 <tr>
     <td>4</td>
