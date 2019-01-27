@@ -2,6 +2,7 @@
 <p>A few mechanisms of existing solutions are listed below :--
 <p> 1.	Lake Cleaning Machine <br>
 * It plucks the weed from the root and lays it on the ground.
+![Lake cleaning machine](https://i.ytimg.com/vi/b7N5ttvnHz8/maxresdefault.jpg)
 <p> 2. Self  removal<br>
 * Water bodies are cleaned manually(with the help of bare hands) by the means of some water transport like boats.
 <p> 3.	Shore Conveyor<br>
