@@ -87,4 +87,5 @@ selection and T- section respectively</td>
     <td>These are used to connect all the equipment's of the machine. </td> 
     <td>[Nut & bolts](http://ijsart.com/Content/PDFDocuments/IJSARTV3I1117780.pdf)</td>
   </tr>
+
 </table>
