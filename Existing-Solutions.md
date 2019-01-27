@@ -1,4 +1,4 @@
-<p>Most of the existing solution require human interference on the machine which is not easy. There is a need for a machine which can be controlled from a place on the land which makes it easier and more comfortable and easier for the users too.
+![qwe](https://sc01.alicdn.com/kf/HTB14Pc1SFXXXXXraXXXq6xXFXXXu/Mini-River-Cleaning-Machine-Cutter-Dredger-for.jpg)<p>Most of the existing solution require human interference on the machine which is not easy. There is a need for a machine which can be controlled from a place on the land which makes it easier and more comfortable and easier for the users too.
 <p>A few mechanisms of existing solutions are listed below :--
 <p> 1.	Lake Cleaning Machine <br>
 * It plucks the weed from the root and lays it on the ground.
