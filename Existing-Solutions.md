@@ -1,0 +1,2 @@
+<p>Most of the existing solution require human interference on the machine which is not easy. There is a need for a machine which can be controlled from a place on the land which makes it easier and more comfortable and easier for the users too.
+### A few existing solutions are listed below
