@@ -2,4 +2,3 @@
 <p>A few existing solutions are listed below :--
 <p> 1.	Lake Cleaning Machine
 <pre>It plucks the weed from the root and lays it on the ground.</pre>
-<p>![](http://bellvista.com.au/lake-cleaning-completed/)
