@@ -1,0 +1,81 @@
+<table style="width:100%">
+  <tr>
+    <th>Serial No</th>
+    <th>Components or parts used 
+    <p>Electrical or Mechanical</th>
+    <th>Mechanism or working principle identified </th> 
+    <th>links</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Jill</td>
+    <td>Smith</td> 
+    <td>50</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Eve</td>
+    <td>Jackson</td> 
+    <td>94</td>
+  </tr>
+<tr>
+    <td>3</td>
+    <td>Jill</td>
+    <td>Smith</td> 
+    <td>50</td>
+  </tr>
+<tr>
+    <td>4</td>
+    <td>Jill</td>
+    <td>Smith</td> 
+    <td>50</td>
+  </tr>
+<tr>
+    <td>5</td>
+    <td>Jill</td>
+    <td>Smith</td> 
+    <td>50</td>
+  </tr>
+<tr>
+    <td>6</td>
+    <td>Jill</td>
+    <td>Smith</td> 
+    <td>50</td>
+  </tr>
+<tr>
+    <td>7</td>
+    <td>Jill</td>
+    <td>Smith</td> 
+    <td>50</td>
+  </tr>
+<tr>
+    <td>8</td>
+    <td>Jill</td>
+    <td>Smith</td> 
+    <td>50</td>
+  </tr>
+<tr>
+    <td>9</td>
+    <td>Jill</td>
+    <td>Smith</td> 
+    <td>50</td>
+  </tr>
+<tr>
+    <td>10</td>
+    <td>Jill</td>
+    <td>Smith</td> 
+    <td>50</td>
+  </tr>
+<tr>
+    <td>11</td>
+    <td>Jill</td>
+    <td>Smith</td> 
+    <td>50</td>
+  </tr>
+<tr>
+    <td>12</td>
+    <td>Jill</td>
+    <td>Smith</td> 
+    <td>50</td>
+  </tr>
+</table>
