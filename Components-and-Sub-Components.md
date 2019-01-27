@@ -57,31 +57,34 @@
 <tr>
     <td>8</td>
     <td>RF Transmitter</td>
-    <td>Smith</td> 
-    <td>50</td>
+    <td>n RF module (radio frequency module) is a (usually) small electronic device used to transmit and/or receive radio signals between two devices
+<p>RF modules typically incorporate a printed circuit board, transmit or receive circuit, antenna, and serial interface for communication to the host processor.</td> 
+    <td>https://en.wikipedia.org/wiki/RF_module</td>
   </tr>
 <tr>
     <td>9</td>
     <td>RF Reciever</td>
-    <td>Smith</td> 
-    <td>50</td>
+    <td>An RF receiver module receives the modulated RF signal, and demodulates it. 
+<p>There are two types of RF receiver modules: superheterodyne receivers and super-regenerative receivers.</td> 
+    <td>https://en.wikipedia.org/wiki/RF_module</td>
   </tr>
 <tr>
     <td>10</td>
     <td>Shaft</td>
-    <td>Smith</td> 
-    <td>50</td>
+    <td>Shaft is used to transmit the torque from motor to chain drive. There is two shaft assembled in machine. Shaft 1 is mounted at the front chain drive of machine and shaft 2 is mounted at the rear chain drive with the help of inclined
+selection and T- section respectively</td> 
+    <td>[Shaft link](http://ijsart.com/Content/PDFDocuments/IJSARTV3I1117780.pdf)</td>
   </tr>
 <tr>
     <td>11</td>
     <td>Water Wheel</td>
-    <td>Smith</td> 
-    <td>50</td>
+    <td>Water wheels are machines that use the energy of flowing or falling water (or both) to turn a wheel. The axle of the turning wheel can then power other machines to do work. Water wheels were used throughout Europe during the Middle Ages (approximately 500 to 1500), as the main source of power for driving large machines.</td> 
+    <td>[Water wheel](https://www.forteachersforstudents.com.au/site/themed-curriculum/water-power/facts/)</td>
   </tr>
 <tr>
     <td>12</td>
     <td>Nuts and Bolts</td>
-    <td>Smith</td> 
-    <td>50</td>
+    <td>These are used to connect all the equipment's of the machine. </td> 
+    <td>[Nut & bolts](http://ijsart.com/Content/PDFDocuments/IJSARTV3I1117780.pdf)</td>
   </tr>
 </table>
