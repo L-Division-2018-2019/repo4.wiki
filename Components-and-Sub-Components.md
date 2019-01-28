@@ -1,4 +1,4 @@
-<table style="width:80%">
+<table style="width:100%">
   <tr>
     <th>Serial No</th>
     <th>Components or parts used 
