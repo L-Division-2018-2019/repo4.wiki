@@ -17,7 +17,11 @@
 ![](https://journeytotheplasticocean.files.wordpress.com/2015/06/img_3414.jpg)
 
 <p> 3.	Shore Conveyor<br>
-* The waste particles from the water bodies are collected at the lower part of the conveyor belt and then it is transferred to the upper part of the conveyor belt.
+--> The waste particles from the water bodies are collected at the lower part of the conveyor belt and then it is transferred to the upper part of the conveyor belt.
+
+![](https://www.weedooboats.com/wp-content/uploads/2015/09/weedoo-portable-conveyor.jpg)
 
 <p> 4.  Weed harvester<br>
-* It mainly removes weeds and other wastes with the help of belt mechanism.
+-> It mainly removes weeds and other wastes with the help of belt mechanism.
+
+![](https://www.aquaticcontrol.co.uk/wp-content/uploads/2017/03/6520-Weed-Harvester-3.jpg)
