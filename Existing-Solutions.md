@@ -10,8 +10,8 @@
 <p> 1.	Lake Cleaning Machine <br>
 --> It plucks the weed from the root and lays it on the ground.
 
-![](https://i.ytimg.com/vi/fqd_RcD49ME/maxresdefault.jpg)
-<p align="center">Fig. 2 Weed Cutter
+![](https://cdn11.bigcommerce.com/s-94ve5l/images/stencil/500x659/products/99/171/HarvesterPulling__65564.1404794981.jpg?c=2)
+<p align="center">Fig. 2 Weed cutter
 
 <p> 2. Self  removal<br>
 --> Water bodies are cleaned manually(with the help of bare hands) by the means of some water transport like boats.
