@@ -10,6 +10,7 @@
 --> It plucks the weed from the root and lays it on the ground.
 
 ![](https://i.ytimg.com/vi/fqd_RcD49ME/maxresdefault.jpg)
+<center>Fig1
 
 <p> 2. Self  removal<br>
 --> Water bodies are cleaned manually(with the help of bare hands) by the means of some water transport like boats.
