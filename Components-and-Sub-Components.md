@@ -1,4 +1,4 @@
-<table style="width:100%">
+<table style="width:80%">
   <tr>
     <th>Serial No</th>
     <th>Components or parts used 
@@ -10,7 +10,7 @@
     <td>1</td>
     <td>Motor</td>
     <td>It converts the electrical energy to mechanical energy. The motor powers a propeller, to steer a boat with an outboard motor, you simply tilt the whole motor casing so the propeller pushes the water away from it at an angle. </td> 
-    <td>[Motor](https://www.explainthatstuff.com/outboardmotors.html)</td>
+    <td>https://www.explainthatstuff.com/outboardmotors.html</td>
   </tr>
   <tr>
     <td>2</td>
@@ -20,14 +20,14 @@
 <p>1) Increased Speed
 <p>2) Increased Force
 <p>3) Change Direction</td> 
-    <td>[Gear](https://en.wikipedia.org/wiki/Gear)</td>
+    <td>https://en.wikipedia.org/wiki/Gear</td>
   </tr>
 <tr>
     <td>3</td>
     <td>Chain</td>
     <td>It is a way of transmitting mechanical power from one place to another.
 <p> The power is conveyed by a roller chain, known as the drive chain, passing over a sprocket gear, with the teeth of the gear meshing with the holes in the links of the chain. The gear is turned, and this pulls the chain putting mechanical force. </td> 
-    <td>[Chain](http://ijsart.com/Content/PDFDocuments/IJSARTV3I1117780.pdf)</td>
+    <td>http://ijsart.com/Content/PDFDocuments/IJSARTV3I1117780.pdf</td>
   </tr>
 <tr>
     <td>4</td>
@@ -73,19 +73,19 @@
     <td>Shaft</td>
     <td>Shaft is used to transmit the torque from motor to chain drive. There is two shaft assembled in machine. Shaft 1 is mounted at the front chain drive of machine and shaft 2 is mounted at the rear chain drive with the help of inclined
 selection and T- section respectively</td> 
-    <td>[Shaft link](http://ijsart.com/Content/PDFDocuments/IJSARTV3I1117780.pdf)</td>
+    <td>http://ijsart.com/Content/PDFDocuments/IJSARTV3I1117780.pdf</td>
   </tr>
 <tr>
     <td>11</td>
     <td>Water Wheel</td>
     <td>Water wheels are machines that use the energy of flowing or falling water (or both) to turn a wheel. The axle of the turning wheel can then power other machines to do work. Water wheels were used throughout Europe during the Middle Ages (approximately 500 to 1500), as the main source of power for driving large machines.</td> 
-    <td>[Water wheel](https://www.forteachersforstudents.com.au/site/themed-curriculum/water-power/facts/)</td>
+    <td>https://www.forteachersforstudents.com.au/site/themed-curriculum/water-power/facts/</td>
   </tr>
 <tr>
     <td>12</td>
     <td>Nuts and Bolts</td>
     <td>These are used to connect all the equipment's of the machine. </td> 
-    <td>[Nut & bolts](http://ijsart.com/Content/PDFDocuments/IJSARTV3I1117780.pdf)</td>
+    <td>http://ijsart.com/Content/PDFDocuments/IJSARTV3I1117780.pdf</td>
   </tr>
 
 </table>
