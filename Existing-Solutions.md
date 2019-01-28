@@ -14,9 +14,10 @@
 <p> 2. Self  removal<br>
 --> Water bodies are cleaned manually(with the help of bare hands) by the means of some water transport like boats.
 
-![](https://www.google.com/search?biw=1536&bih=754&tbm=isch&sa=1&ei=d4tOXNurB8S4rQG4tLegAQ&q=cleaning+water+bodies&oq=cleaning+water+bodies&gs_l=img.3..35i39l2j0i8i30.31442.31442..31729...0.0..0.113.113.0j1......1....1..gws-wiz-img.mmV58Sa6gx0#imgdii=SpkXp91wZmHnLM:&imgrc=p_A8W6p_lPykKM:)
+![](https://journeytotheplasticocean.files.wordpress.com/2015/06/img_3414.jpg)
 
 <p> 3.	Shore Conveyor<br>
 * The waste particles from the water bodies are collected at the lower part of the conveyor belt and then it is transferred to the upper part of the conveyor belt.
+
 <p> 4.  Weed harvester<br>
 * It mainly removes weeds and other wastes with the help of belt mechanism.
