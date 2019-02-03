@@ -1,12 +1,14 @@
-## Project on Beach Cleaning Robot
-<p>As a part of sustainable development initiative, Government of India is very keen on building a machine which will be for cleaning beaches.
-<p><b>Overview</b>
-<p>Due to lack of circulation, water can become more undrinkable. To ensure clean and safe drinking  water, regular cleaning of the water bodies has to be taken care of. This task is difficult for the human population to carry out and thus the only convenient way is through robot.[1]
+# Project on Beach Cleaning Robot
+<p>As a part of sustainable development initiative, Government of India is very keen on building a machine which will be for cleaning beaches.<br>
+
+## Overview :
+<p>Due to lack of circulation, water can become more undrinkable. To ensure clean and safe drinking  water, regular cleaning of the water bodies has to be taken care of. This task is difficult for the human population to carry out and thus the only convenient way is through robot.
 <p>Such a robot should be able to carry out the task of removing waste materials present on the surface of the water. It must be taken care that the robot used should be completely pollution free and must not harm the aquatic life.<br>
 
-<p align="center"><img src="https://uwaterloo.ca/events/sites/ca.events/files/styles/body-500px-wide/public/uploads/images/eng_ex_col.jpg?itok=3kNiQTo2">
+<p align="center"><img src="https://img.newatlas.com/chicago-river-trash-robot-1.png?auto=format%2Ccompress&ch=Width%2CDPR&fit=crop&h=347&q=60&rect=0%2C49%2C1184%2C666&w=616&s=72ad2501ee0b8e27061a51b6c78429c1">
+<p align="center">Fig : Water Cleaning Robot
 
-# Existing Solutions : 
+## Existing Solutions : 
 
 <p>Most of the existing solution require human interference on the machine which is not easy. There is a need for a machine which can be controlled from a place on the land which makes it easier and more comfortable and easier for the users too.
 
@@ -15,7 +17,7 @@
 ![](https://watermanagementtech.com/wp-content/uploads/2016/07/SCAVENGER-DIAGRAM-1024x580.jpg)
 <p align="center">Fig. 1 Cleaning System
 
-<p><b>A few mechanisms of existing solutions are listed below :--</b>
+### A few mechanisms of existing solutions are listed below :
 
 <p> 1.	Lake Cleaning Machine <br>
 --> It plucks the weed from the root and lays it on the ground.
