@@ -9,13 +9,16 @@
 |1| Where will the robot be used(Water or shore)? | Objective  |
 |2| How should be the power backup of the robot?  | Objective   |
 |3| Should it be manually controlled or automatic?| Objective |
-|4| 
-|5| What is the time duration to complete the project? | Constraint |
-|6| What is the Budget of the product? | Constraint|
-|7| What should be the size of the product? | Constraint |
-|8| How should the robot collect the waste? | Function |
-|9| ||
+|4| What is the time duration to complete the project? | Constraint |
+|5| What is the Budget of the product? | Constraint|
+|6| What should be the size of the product? | Constraint |
+|7| How should the robot collect the waste? | Function |
+|8| ||
 <br>
 Brainstorming and basic literature survey helps the design team to understand the problem and helps to arrive at defining problem statement.
-
-Following was the information obtained through basic research an customer interaction.
+<p>
+<p>Following was the information obtained through basic research an customer interaction.
+|S|Observation and from Lit.Survey|Requirements|
+|-------------------------------|------------|
+|||
+|||
