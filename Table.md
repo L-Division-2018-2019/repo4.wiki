@@ -1,14 +1,14 @@
 | Serial No| Components used : Electrical|Components used : Mechanical |Mechanism identified|Links|
 |-------|--------------------------------|-----------------------------|--------------------|-----|
-|   1    | Motor                         |                             |It converts the electrical energy to mechanical energy.                   |                                      [Motor :](https://www.explainthatstuff.com/outboardmotors.html) |
-|   2    | Gear	 | Orange     |
-|   3    | Chain	| Apple      |
-|   4    | Battery| Orange     |
-|   5    | Conveyer Belt	| Apple      |
-|   6    | Sprocket| Orange     |
-|   7    | Propeller| Apple      |
-|   8    | RF Transmitter	| Orange     |
-|   9    | RF Reciever	| Apple      |
-|   10   | Shaft| Orange     |
-|   11   | Water Wheel	| Apple      |
-|   12   | Nuts and Bolts	| Orange     |
+|   1    | Motor                         |                             |	It converts the electrical energy to mechanical energy. The motor powers a propeller, to steer a boat with an outboard motor, you simply tilt the whole motor casing so the propeller pushes the water away from it at an angle.                   |                                      [Motor ](https://www.explainthatstuff.com/outboardmotors.html) |
+|   2    | Gear	 |     |	Gears are used for transmitting power from one part of a machine to another.Gears are mechanisms that mesh together via teeth and are used to transmit rotary motion from one shaft to another. Each time you pass power from one gear wheel to another, you can do one of three things:<p>1) Increased Speed <p>2) Increased Force<p> 3) Change Direction|[Gear](https://en.wikipedia.org/wiki/Gear)
+|   3    | Chain	|      |It is a way of transmitting mechanical power from one place to another.<p>The power is conveyed by a roller chain, known as the drive chain, passing over a sprocket gear, with the teeth of the gear meshing with the holes in the links of the chain. The gear is turned, and this pulls the chain putting mechanical force.|[Chain](http://ijsart.com/Content/PDFDocuments/IJSARTV3I1117780.pdf)|
+|   4    | Battery|   |It is a combination of cells which is used to convert chemical energy into electrical energy.|[Battery](https://en.wikipedia.org/wiki/Electric_battery#Principle_of_operation)
+|   5    | Conveyer Belt	|       |Conveyor belts, work by using two pulleys that continually loop over the material that rotates over them. This is done with endless procession of hooks, gears, buckets, and a wide rubber belt. The belt is then supported by a series of rollers along the path. The rollers in the center of the device prevents the conveyor from sagging in the middle while it is carrying a load.|[Conveyer Belt](https://www.thomasnet.com/about/conveyor-systems-18890608.html)|
+|   6    | Sprocket|     |Eight sprockets are used in the project n which four of them having same dimensions are mounted on the shaft of carrying belt with help of chain and the remaining four are used to drive the water wheel which is used to float the machine in water.|[Sprocket](http://ijsart.com/Content/PDFDocuments/IJSARTV3I1117780.pdf)|
+|   7    | Propeller|      |	It transmits power by converting rotational motion into thrust. A pressure difference is produced between the forward and rear surfaces of the airfoil-shaped blade, and a water is accelerated behind the blade.|[Propeller](https://www.skyfilabs.com/project-ideas/water-cleaning-boat)|
+|   8    | RF Transmitter	|      |RF module (radio frequency module) is a (usually) small electronic device used to transmit and/or receive radio signals between two devices, RF modules typically incorporate a printed circuit board, transmit or receive circuit, antenna, and serial interface for communication to the host processor.|[RF Transmitter](https://en.wikipedia.org/wiki/RF_module)|
+|   9    | RF Receiver	|     |An RF receiver module receives the modulated RF signal, and demodulates it.There are two types of RF receiver modules: superheterodyne receivers and super-regenerative receivers.|[RF Receiver](https://en.wikipedia.org/wiki/RF_module)|
+|   10   | Shaft|     |	Shaft is used to transmit the torque from motor to chain drive. There is two shaft assembled in machine. Shaft 1 is mounted at the front chain drive of machine and shaft 2 is mounted at the rear chain drive with the help of inclined selection and T- section respectively.|[Shaft](http://ijsart.com/Content/PDFDocuments/IJSARTV3I1117780.pdf)|
+|   11   | Water Wheel	|       |Water wheels are machines that use the energy of flowing or falling water (or both) to turn a wheel. The axle of the turning wheel can then power other machines to do work. Water wheels were used throughout Europe during the Middle Ages (approximately 500 to 1500), as the main source of power for driving large machines.|[Water Wheels](https://www.forteachersforstudents.com.au/site/themed-curriculum/water-power/facts/)|
+|   12   | Nuts and Bolts	|      |These are used to connect all the equipment's of the machine.|[Nuts & Bolts](http://ijsart.com/Content/PDFDocuments/IJSARTV3I1117780.pdf)
