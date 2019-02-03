@@ -1,6 +1,6 @@
-| Serial No| Components used : Electrical|Components used : Mechanical |Mechanism or working principle identified|Links|
-|-------|--------------------------------|-----------------------------|-----------------------------------------|-----|
-|   1    | Motor                         |                             |It converts the electrical energy to mechanical energy. The motor powers a propeller, to steer a boat with an outboard motor, you simply tilt the whole motor casing so the propeller pushes the water away from it at an angle.                   |                                      [Motor :](https://www.explainthatstuff.com/outboardmotors.html) |
+| Serial No| Components used : Electrical|Components used : Mechanical |Mechanism identified|Links|
+|-------|--------------------------------|-----------------------------|--------------------|-----|
+|   1    | Motor                         |                             |It converts the electrical energy to mechanical energy.                   |                                      [Motor :](https://www.explainthatstuff.com/outboardmotors.html) |
 |   2    | Gear	 | Orange     |
 |   3    | Chain	| Apple      |
 |   4    | Battery| Orange     |
