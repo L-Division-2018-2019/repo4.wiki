@@ -1,16 +1,16 @@
 # Project on Beach Cleaning Robot
-<p>As a part of sustainable development initiative, Government of India is very keen on building a machine which will be for cleaning beaches.<br>
+<p>As a part of sustainable development initiative, Government of India is very keen on building a machine which will be used for cleaning beaches.<br>
 
 ## Overview :
-<p>Due to lack of circulation, water can become more undrinkable. To ensure clean and safe drinking  water, regular cleaning of the water bodies has to be taken care of. This task is difficult for the human population to carry out and thus the only convenient way is through robot.
-<p>Such a robot should be able to carry out the task of removing waste materials present on the surface of the water. It must be taken care that the robot used should be completely pollution free and must not harm the aquatic life.<br>
+<p>Due to lack of circulation, water can become more contaminated. To ensure clean and safe drinking  water, regular cleaning of the water bodies has to be taken care of. This task is difficult for the human population to carry out and thus the only convenient way is through robot.
+<p>The mechanism of the robot should be such that it should be able to carry out the task of removing waste materials present on the surface of the water. It must be taken care that the robot used should be completely Eco-friendly and must neither harm the aquatic life nor contaminate the water.<br>
 
 <p align="center"><img src="https://img.newatlas.com/chicago-river-trash-robot-1.png?auto=format%2Ccompress&ch=Width%2CDPR&fit=crop&h=347&q=60&rect=0%2C49%2C1184%2C666&w=616&s=72ad2501ee0b8e27061a51b6c78429c1" width="550" height="300">
 <p align="center">Fig : Water Cleaning Robot
 
 ## Existing Solutions : 
 
-<p>Most of the existing solution require human interference on the machine which is not easy. There is a need for a machine which can be controlled from a place on the land which makes it easier and more comfortable and easier for the users too.
+<p>Most of the existing solutions require human interference(that is manual control) on the machine which is not easy. There is a need for a machine/robot which can be controlled from a distant place on the land which makes it more feasible, comfortable and even simple to use for any of the respective users.
 
 <p align="center"><img src="https://watermanagementtech.com/wp-content/uploads/2016/07/SCAVENGER-DIAGRAM-1024x580.jpg"width="700" height="400">
 <p align="center">Fig.1 : Working of the water cleaning boat
@@ -26,7 +26,7 @@
 
 <p><b> 2. Self  removal</b><br>
 
-* Water bodies are cleaned manually(with the help of bare hands) by the means of some water transport like boats.
+* Water bodies are cleaned manually(with the help of bare hands) by the means of some water transport like boats and many more.
 
 <p align="center"><img src="https://journeytotheplasticocean.files.wordpress.com/2015/06/img_3414.jpg"width="550" height="300">
 <p align="center">Fig.3 : Self Removal
@@ -45,100 +45,25 @@
 <p align="center"><img src="https://www.aquaticcontrol.co.uk/wp-content/uploads/2017/03/6520-Weed-Harvester-3.jpg" width="550" height="300">
 <p align="center">Fig. 5 : Weed Harvester
 
-# Components and Sub-Components
-<table style="width:100%">
-  <tr>
-    <th>Serial No</th>
-    <th>Components or parts used 
-    <p>Electrical or Mechanical</th>
-    <th>Mechanism or working principle identified </th> 
-    <th>Links</th>
-  </tr>
-  <tr>
-    <td>1</td>
-    <td>Motor</td>
-    <td>It converts the electrical energy to mechanical energy. The motor powers a propeller, to steer a boat with an outboard motor, you simply tilt the whole motor casing so the propeller pushes the water away from it at an angle. </td> 
-    <td>[https://www.explainthatstuff.com/outboardmotors.html](Motor)</td>
-  </tr>
-  <tr>
-    <td>2</td>
-    <td>Gear</td>
-    <td>Gears are used for transmitting power from one part of a machine to another.Gears are mechanisms that mesh together via teeth and are used to transmit rotary motion from one shaft to another
-<p>Each time you pass power from one gear wheel to another, you can do one of three things:
-<p>1) Increased Speed
-<p>2) Increased Force
-<p>3) Change Direction</td> 
-    <td>https://en.wikipedia.org/wiki/Gear</td>
-  </tr>
-<tr>
-    <td>3</td>
-    <td>Chain</td>
-    <td>It is a way of transmitting mechanical power from one place to another.
-<p> The power is conveyed by a roller chain, known as the drive chain, passing over a sprocket gear, with the teeth of the gear meshing with the holes in the links of the chain. The gear is turned, and this pulls the chain putting mechanical force. </td> 
-    <td>http://ijsart.com/Content/PDFDocuments/IJSARTV3I1117780.pdf</td>
-  </tr>
-<tr>
-    <td>4</td>
-    <td>Battery</td>
-    <td>It is a combination of cells which is used to convert chemical energy into electrical energy.</td> 
-    <td>https://en.wikipedia.org/wiki/Electric_battery#Principle_of_operation</td>
-  </tr>
-<tr>
-    <td>5</td>
-    <td>Conveyer Belt</td>
-    <td>Conveyor belts, work by using two pulleys that continually loop over the material that rotates over them. This is done with endless procession of hooks, gears, buckets, and a wide rubber belt. The belt is then supported by a series of rollers along the path. The rollers in the center of the device prevents the conveyor from sagging in the middle while it is carrying a load.</td> 
-    <td>https://www.thomasnet.com/about/conveyor-systems-18890608.html</td>
-  </tr>
-<tr>
-    <td>6</td>
-    <td>Sprocket</td>
-    <td>Eight sprockets are used in the project n which four of them having same dimensions are mounted on the shaft of 
-   carrying belt with help of chain and the remaining four are used to drive the water wheel which is used to float the machine in water. </td> 
-    <td>http://ijsart.com/Content/PDFDocuments/IJSARTV3I1117780.pdf</td>
-  </tr>
-<tr>
-    <td>7</td>
-    <td>Propeller</td>
-    <td> It transmits power by converting rotational motion into thrust. A pressure difference is produced between the forward and rear surfaces of the airfoil-shaped blade, and a water is accelerated behind the blade.</td> 
-    <td>https://www.skyfilabs.com/project-ideas/water-cleaning-boat</td>
-  </tr>
-<tr>
-    <td>8</td>
-    <td>RF Transmitter</td>
-    <td>n RF module (radio frequency module) is a (usually) small electronic device used to transmit and/or receive radio signals between two devices
-<p>RF modules typically incorporate a printed circuit board, transmit or receive circuit, antenna, and serial interface for communication to the host processor.</td> 
-    <td>https://en.wikipedia.org/wiki/RF_module</td>
-  </tr>
-<tr>
-    <td>9</td>
-    <td>RF Reciever</td>
-    <td>An RF receiver module receives the modulated RF signal, and demodulates it. 
-<p>There are two types of RF receiver modules: superheterodyne receivers and super-regenerative receivers.</td> 
-    <td>https://en.wikipedia.org/wiki/RF_module</td>
-  </tr>
-<tr>
-    <td>10</td>
-    <td>Shaft</td>
-    <td>Shaft is used to transmit the torque from motor to chain drive. There is two shaft assembled in machine. Shaft 1 is mounted at the front chain drive of machine and shaft 2 is mounted at the rear chain drive with the help of inclined
-selection and T- section respectively</td> 
-    <td>http://ijsart.com/Content/PDFDocuments/IJSARTV3I1117780.pdf</td>
-  </tr>
-<tr>
-    <td>11</td>
-    <td>Water Wheel</td>
-    <td>Water wheels are machines that use the energy of flowing or falling water (or both) to turn a wheel. The axle of the turning wheel can then power other machines to do work. Water wheels were used throughout Europe during the Middle Ages (approximately 500 to 1500), as the main source of power for driving large machines.</td> 
-    <td>https://www.forteachersforstudents.com.au/site/themed-curriculum/water-power/facts/</td>
-  </tr>
-<tr>
-    <td>12</td>
-    <td>Nuts and Bolts</td>
-    <td>These are used to connect all the equipment's of the machine. </td> 
-    <td>http://ijsart.com/Content/PDFDocuments/IJSARTV3I1117780.pdf</td>
-  </tr>
+## Components and Sub-Components :
 
-</table>
+| Serial No| Components used : Electrical|Components used : Mechanical |Mechanism identified|Links|
+|-------|--------------------------------|-----------------------------|--------------------|-----|
+|   1    | Motor                         |                             |	It converts the electrical energy into mechanical energy. The motor powers a propeller, to steer a boat with an outboard motor, you simply tilt the whole motor casing so the propeller pushes the water away from it at an angle.                   |                                      [Motor ](https://www.explainthatstuff.com/outboardmotors.html) |
+|   2    | Gear	 |     |	Gears are used for transmitting power from one part of a machine to another.Gears are mechanisms that mesh together via teeth and are used to transmit rotary motion from one shaft to another. Each time you pass power from one gear wheel to another, you can do one of three things:<p>1) Increase Speed <p>2) Increase Force<p> 3) Change Direction|[Gear](https://en.wikipedia.org/wiki/Gear)
+|   3    | Chain	|      |It is a way of transmitting mechanical power from one place to another.<p>The power is conveyed by a roller chain, known as the drive chain, passing over a sprocket gear, with the teeth of the gear meshing with the holes in the links of the chain. The gear is turned, and this pulls the chain putting mechanical force.|[Chain](http://ijsart.com/Content/PDFDocuments/IJSARTV3I1117780.pdf)|
+|   4    | Battery|   |It is a combination of cells which is used to convert chemical energy into electrical energy.|[Battery](https://en.wikipedia.org/wiki/Electric_battery#Principle_of_operation)
+|   5    | Conveyer Belt	|       |Conveyor belts, work by using two pulleys that continually loop over the material that rotates over them. This is done with endless procession of hooks, gears, buckets, and a wide rubber belt. The belt is then supported by a series of rollers along the path. The rollers in the center of the device prevents the conveyor from sagging in the middle while it is carrying a load.|[Conveyer Belt](https://www.thomasnet.com/about/conveyor-systems-18890608.html)|
+|   6    | Sprocket|     |Eight sprockets are used in the project n which four of them having same dimensions are mounted on the shaft of carrying belt with help of chain and the remaining four are used to drive the water wheel which is used to float the machine in water.|[Sprocket](http://ijsart.com/Content/PDFDocuments/IJSARTV3I1117780.pdf)|
+|   7    | Propeller|      |	It transmits power by converting rotational motion into thrust. A pressure difference is produced between the forward and rear surfaces of the airfoil-shaped blade, and a water is accelerated behind the blade.|[Propeller](https://www.skyfilabs.com/project-ideas/water-cleaning-boat)|
+|   8    | RF Transmitter	|      |RF module (radio frequency module) is a (usually) small electronic device used to transmit and/or receive radio signals between two devices, RF modules typically incorporate a printed circuit board, transmit or receive circuit, antenna, and serial interface for communication to the host processor.|[RF Transmitter](https://en.wikipedia.org/wiki/RF_module)|
+|   9    | RF Receiver	|     |An RF receiver module receives the modulated RF signal, and demodulates it.There are two types of RF receiver modules: superheterodyne receivers and super-regenerative receivers.|[RF Receiver](https://en.wikipedia.org/wiki/RF_module)|
+|   10   | Shaft|     |	Shaft is used to transmit the torque from motor to chain drive. There is two shaft assembled in machine. Shaft 1 is mounted at the front chain drive of machine and shaft 2 is mounted at the rear chain drive with the help of inclined selection and T- section respectively.|[Shaft](http://ijsart.com/Content/PDFDocuments/IJSARTV3I1117780.pdf)|
+|   11   | Water Wheel	|       |Water wheels are machines that use the energy of flowing or falling water (or both) to turn a wheel. The axle of the turning wheel can then power other machines to do work. Water wheels were used throughout Europe during the Middle Ages (approximately 500 to 1500), as the main source of power for driving large machines.|[Water Wheels](https://www.forteachersforstudents.com.au/site/themed-curriculum/water-power/facts/)|
+|   12   | Nuts and Bolts	|      |These are used to connect all the equipment's of the machine.|[Nuts & Bolts](http://ijsart.com/Content/PDFDocuments/IJSARTV3I1117780.pdf)
+|13|Arduino Mega |          | Arduino is an open-source platform used for building electronics projects. Arduino consists of both a physical programmable circuit board (often referred to as a microcontroller) and a piece of software, or IDE (Integrated Development Environment) that runs on your computer, used to write and upload computer code to the physical board.<p>The Arduino hardware and software was designed for designers, hackers, newbies, and anyone interested in creating interactive objects or environments.|[Arduino](https://learn.sparkfun.com/tutorials/what-is-an-arduino/all#introduction)|
 
-## Observation
+## Observation :
 <b>1. Chain mechanism : </b><br>
 
 *  It helps in transferring of energy applied in the front part to turn the wheel which is placed 
