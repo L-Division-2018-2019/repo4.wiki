@@ -45,6 +45,20 @@
 <p align="center"><img src="https://www.aquaticcontrol.co.uk/wp-content/uploads/2017/03/6520-Weed-Harvester-3.jpg" width="550" height="300">
 <p align="center">Fig. 5 : Weed Harvester
 
+
+## DIY Projects :
+<p>Below are the following links that are related to our project :
+
+* https://www.instructables.com/id/PANDA-THE-ULTIMATE-CLEANING-ROBOT/
+
+* https://www.instructables.com/id/Vacuum-Cleanin-RC-Robot/
+
+* https://www.youtube.com/watch?v=tiD65VBrrRM
+
+* https://www.youtube.com/watch?v=QHqOQCOPuTc
+
+* https://www.youtube.com/watch?v=bOOqnBFDF-E
+
 ## Components and Sub-Components :
 
 | Serial No| Components used : Electrical|Components used : Mechanical |Mechanism identified|Links|
@@ -62,8 +76,9 @@
 |   11   | Water Wheel	|       |Water wheels are machines that use the energy of flowing or falling water (or both) to turn a wheel. The axle of the turning wheel can then power other machines to do work. Water wheels were used throughout Europe during the Middle Ages (approximately 500 to 1500), as the main source of power for driving large machines.|[Water Wheels](https://www.forteachersforstudents.com.au/site/themed-curriculum/water-power/facts/)|
 |   12   | Nuts and Bolts	|      |These are used to connect all the equipment's of the machine.|[Nuts & Bolts](http://ijsart.com/Content/PDFDocuments/IJSARTV3I1117780.pdf)
 |13|Arduino Mega |          | Arduino is an open-source platform used for building electronics projects. Arduino consists of both a physical programmable circuit board (often referred to as a microcontroller) and a piece of software, or IDE (Integrated Development Environment) that runs on your computer, used to write and upload computer code to the physical board.<p>The Arduino hardware and software was designed for designers, hackers, newbies, and anyone interested in creating interactive objects or environments.|[Arduino](https://learn.sparkfun.com/tutorials/what-is-an-arduino/all#introduction)|
-
-## Observation :
+<p align="center">Table : 1<br>
+ 
+## Observations :
 <b>1. Chain mechanism : </b><br>
 
 *  It helps in transferring of energy applied in the front part to turn the wheel which is placed 
@@ -98,6 +113,46 @@ src="http://3.bp.blogspot.com/-nCOS07yErko/VQ1iOw_MMfI/AAAAAAAAAQ0/bOgavH2zm-Q/s
   to do the respective task.<br>
 
 <p align="center"><img src="http://www.ardumotive.com/uploads/1/2/7/2/12726513/211479849_orig.jpg"width="550" height="300">
-<p align="center ">Fig.9 : App Controlled Motion
+<p align="center">Fig.9 : App Controlled Motion<br>
+
+## Concepts for the Project :
+
+### Concept 1 : Conveyer Belt<br>
+<b>Mechanism:</b> 
+
+*  It takes the waste by the conveyer belt and puts it at the back
+in a container.
+
+*  It consists of sensor which helps the machine to detect the waste.
+<p align="center"><img src="https://5.imimg.com/data5/FN/KA/MY-4139755/conveyor-belt-500x500.jpg" width="550" height="300">
+<p align="center">Fig.10 : Rubber Belt<br>
+
+### Concept 2 : Lifting Machine
+<b>Mechanism:</b>
+
+* It lifts the all plastic and floating materials.
+<p align="center"><img src="https://www.cubcadet.com/wcpics/CubCadet/products/19A30017OEM_part_detail_zoom.png" width="550" height="300">
+<p align="center">Fig.11 : Dozer Lift Mechanism<br>
+
+### Concept 3 : Vaccum Cleaning
+<b>Mechanism:</b>
+
+* It sucks all the waste materials inside the boat.
+<p align="center"><img src="http://www.bluebird-electric.net/oceanography/Ocean_Plastic_International_Rescue/Ocean_Rescue_International_Pictures/seavax-tank-testing-pv-panels-tracking.jpg" width="550" height="300">
+<p align="center">Fig.12 : Waste Sucker Machine<br>
+
+### Concept 4 : Fishing nets
+<b>Mechanism:</b>
+
+* It collects all the waste materials inside the water in net.
+<p align="center"><img src="https://static.independent.co.uk/s3fs-public/thumbnails/image/2018/03/22/13/ocean-cleanup-nets.jpg" width="550" height="300">
+<p align="center">Fig.13 : Fish Nets<br>
+
+## Cost Estimation :
+<p>The cost of the existing solution ranges from Rs.69,970/- to Rs.3,49,850 according to the survey of the smale scale weed harvester.
+
+
+
+
 
 
