@@ -20,7 +20,7 @@
 <p> 1.	Lake Cleaning Machine <br>
 --> It plucks the weed from the root and lays it on the ground.
 
-![](https://cdn11.bigcommerce.com/s-94ve5l/images/stencil/500x659/products/99/171/HarvesterPulling__65564.1404794981.jpg?c=2)
+<p align="center"><img src="https://cdn11.bigcommerce.com/s-94ve5l/images/stencil/500x659/products/99/171/HarvesterPulling__65564.1404794981.jpg?c=2">
 <p align="center">Fig. 2 Weed cutter
 
 <p> 2. Self  removal<br>
