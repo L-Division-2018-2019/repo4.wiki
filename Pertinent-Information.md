@@ -12,10 +12,8 @@
 
 <p>Most of the existing solution require human interference on the machine which is not easy. There is a need for a machine which can be controlled from a place on the land which makes it easier and more comfortable and easier for the users too.
 
-<p>Working of the water cleaning boat 
-
 <p align="center"><img src="https://watermanagementtech.com/wp-content/uploads/2016/07/SCAVENGER-DIAGRAM-1024x580.jpg"width="700" height="400">
-<p align="center">Fig. 1 Cleaning System
+<p align="center">Fig.1 : Working of the water cleaning boat
 
 ### A few mechanisms of existing solutions are listed below :
 
@@ -24,28 +22,28 @@
 * It plucks the weed from the root and lays it on the ground.
 
 <p align="center"><img src="https://cdn11.bigcommerce.com/s-94ve5l/images/stencil/500x659/products/99/171/HarvesterPulling__65564.1404794981.jpg?c=2" width="550" height="300">
-<p align="center">Fig. 2 Weed cutter
+<p align="center">Fig.2 : Weed cutter
 
 <p><b> 2. Self  removal</b><br>
 
 * Water bodies are cleaned manually(with the help of bare hands) by the means of some water transport like boats.
 
 <p align="center"><img src="https://journeytotheplasticocean.files.wordpress.com/2015/06/img_3414.jpg"width="550" height="300">
-<p align="center">Fig. 3 Self Removal
+<p align="center">Fig.3 : Self Removal
 
 <p><b> 3.	Shore Conveyor</b><br>
 
 * The waste particles from the water bodies are collected at the lower part of the conveyor belt and then it is transferred to the upper part of the conveyor belt.
 
 <p align="center"><img src="https://www.weedooboats.com/wp-content/uploads/2015/09/weedoo-portable-conveyor.jpg"width="550" height="300">
-<p align="center">Fig. 4 Shore Conveyor
+<p align="center">Fig.4 : Shore Conveyor
 
 <p><b> 4.  Weed harvester</b><br>
 
 * It mainly removes weeds and other wastes with the help of belt mechanism.
 
-<p align="center"><img src="https://www.aquaticcontrol.co.uk/wp-content/uploads/2017/03/6520-Weed-Harvester-3.jpg"width="550" height="300">
-<p align="center">Fig. 5 Weed Harvester
+<p align="center"><img src="https://www.aquaticcontrol.co.uk/wp-content/uploads/2017/03/6520-Weed-Harvester-3.jpg" width="550" height="300">
+<p align="center">Fig. 5 : Weed Harvester
 
 # Components and Sub-Components
 <table style="width:100%">
@@ -139,5 +137,42 @@ selection and T- section respectively</td>
   </tr>
 
 </table>
+
+## Observation
+<b>1. Chain mechanism : </b><br>
+
+*  It helps in transferring of energy applied in the front part to turn the wheel which is placed 
+   behind.<br>
+
+* It makes the movement easier and smoother.<br>
+<p align="center"><img src="https://img1.cgtrader.com/items/129935/a0e46e0bc5/motorcycle-bike-chain-system-riged-3d-model-animated-rigged-max-obj-3ds-fbx-mtl.jpg" width="450" height="300">
+<p align="center">Fig.6 : Chain
+
+<b>2. Gears : </b><br>
+
+* It helps to transfer rotary motion from one shaft to another.<br>
+
+* It helps the rider to cover distances in a easier way with respect to his basis of interest.<br>
+
+<p align="center"><img src="https://keyassets.timeincuk.net/inspirewp/live/wp-content/uploads/sites/2/2014/12/Gear-article-main-pic-3.jpg" width="550" height="300">
+<p align="center">Fig.7 : Gear
+
+<b>3. Signal receiver in Television : </b><br>
+
+* The signal transmitted from the remote through a radio frequency(rf) transmitter is received 
+  through a radio frequency receiver present in the television. Learning this mechanism helps us to 
+  understand how to control the bot from the remote.<br>
+
+<p align="center"><img
+src="http://3.bp.blogspot.com/-nCOS07yErko/VQ1iOw_MMfI/AAAAAAAAAQ0/bOgavH2zm-Q/s1600/LOCAL%2BRECEIVER.png" width="550" height="300">
+<p align="center">Fig.8 : Siginal Receiver
+
+<b>4. App to control motion:</b><br>
+
+* The app helps in controlling the motion of the boat with the help of an Arduino  which is coded 
+  to do the respective task.<br>
+
+<p align="center"><img src="http://www.ardumotive.com/uploads/1/2/7/2/12726513/211479849_orig.jpg"width="550" height="300">
+<p align="center ">Fig.9 : App Controlled Motion
 
 
