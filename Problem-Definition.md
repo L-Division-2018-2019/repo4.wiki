@@ -59,8 +59,11 @@ Brainstorming and basic literature survey helps the design team to understand th
 <p>4. The dimensions should be approximately equal to (1.5ft*1ft*0.8ft).
 
 ### Problem definition version 1.2
-<p>""Design a beach cleaning robot which has the ability to float on the surface of the water.It should have a good battery backup, affordable and should be easy to maintain.The robot must approximately weigh upto 4.5 kg's and should not cost more than Rs 4500. The dimensions of the robot must approximately equal to 1.5ft*1ft*0.8ft. The project must be completed within 3 months.
+<p>"Design a beach cleaning robot which has the ability to float on the surface of the water.It should have a good battery backup, affordable and should be easy to maintain.The robot must approximately weigh upto 4.5 kg's and should not cost more than Rs 4500. The dimensions of the robot must approximately equal to 1.5ft*1ft*0.8ft. The project must be completed within 3 months."
 
 ### 1.3 Identify Functions
-<p>1. 
+<p>1. The robot should be able to collect the waste floating on the water.
+<p>2. The waste collected should be stored in a container.
 
+### Problem definition version 1.3
+<p> "Design a beach cleaning robot which has the ability to float on the surface of the water.It should have a good battery backup, affordable and should be easy to maintain.The robot must approximately weigh upto 4.5 kg's and should not cost more than Rs 4500. The dimensions of the robot must approximately equal to 1.5ft*1ft*0.8ft. The project must be completed within 3 months.The robot should collect the waste floating on the water and store it in the container."
