@@ -15,3 +15,6 @@
 |7| What should be the size of the product? | Constraint |
 |8| How should the robot collect the waste? | Function |
 |9| ||
+## Brainstorming and basic literature survey helps the design team to understand the problem and helps to arrive at defining problem statement.
+
+Following was the information obtained through basic research an customer interaction.
