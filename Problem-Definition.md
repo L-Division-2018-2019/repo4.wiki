@@ -1,0 +1,17 @@
+# Phase 1 : Problem Definition
+## Case Study
+### 1. Need Statement : **BEACH CLEANING ROBOT**
+### 2. Designers : Raksha Burli [1209] , Rishabh Gautam [1211], Ritesh Honnalli [1212], Savitri Khyadad [1235]
+### 3. Clients : Deepa Madam
+### 4. Users : Government
+|Sl.No| Questions | This question helps the designer to identify : |
+|-----| ------------- | ------------- |
+|1| Where will the robot be used(Water or shore)? | Objective  |
+|2| How should be the power backup of the robot?  | Objective   |
+|3| Should it be manually controlled or automatic?| Objective |
+|4| 
+|5| What is the time duration to complete the project? | Constraint |
+|6| What is the Budget of the product? | Constraint|
+|7| What should be the size of the product? | Constraint |
+|8| How should the robot collect the waste? | Function |
+|9| ||
