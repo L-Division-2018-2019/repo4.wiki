@@ -13,7 +13,7 @@
 |5| What is the Budget of the product? | Constraint|
 |6| What should be the size of the product? | Constraint |
 |7| How should the robot collect the waste? | Function |
-|8| ||
+|8| Where should the waste be stored?|Function|
 <br>
 Brainstorming and basic literature survey helps the design team to understand the problem and helps to arrive at defining problem statement.
 <p>
