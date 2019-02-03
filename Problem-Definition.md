@@ -17,8 +17,6 @@
 <br>
 Brainstorming and basic literature survey helps the design team to understand the problem and helps to arrive at defining problem statement.
 <p>
-<p>Following was the information obtained through basic research an customer interaction.
-|S|Observation and from Lit.Survey|Requirements|
-|-------------------------------|------------|
-|||
-|||
+<p>Following was the information obtained through basic research an customer interaction.<br>
+|Sl.No| Observation and from Lit.Survey| Requirements |
+|-----| -------------------------------| ------------ |
