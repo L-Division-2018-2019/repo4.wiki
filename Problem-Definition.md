@@ -5,7 +5,7 @@
 ### 3. Clients : Deepa Madam
 ### 4. Users : Government
 |Sl.No| Questions | This question helps the designer to identify : |
-|-----| ------------- | ------------- |
+|-----| ------------- | ------------------------------------------ |
 |1| Where will the robot be used(Water or shore)? | Objective  |
 |2| How should be the power backup of the robot?  | Objective   |
 |3| Should it be manually controlled or automatic?| Objective |
@@ -15,6 +15,7 @@
 |7| What should be the size of the product? | Constraint |
 |8| How should the robot collect the waste? | Function |
 |9| ||
+<br>
 Brainstorming and basic literature survey helps the design team to understand the problem and helps to arrive at defining problem statement.
 
 Following was the information obtained through basic research an customer interaction.
