@@ -61,6 +61,8 @@
 
 ## Components and Sub-Components :
 
+<p align="center">Table : 1<br>
+
 | Serial No| Components used : Electrical|Components used : Mechanical |Mechanism identified|Links|
 |-------|--------------------------------|-----------------------------|--------------------|-----|
 |   1    | Motor                         |                             |	It converts the electrical energy into mechanical energy. The motor powers a propeller, to steer a boat with an outboard motor, you simply tilt the whole motor casing so the propeller pushes the water away from it at an angle.                   |                                      [Motor ](https://www.explainthatstuff.com/outboardmotors.html) |
@@ -76,7 +78,7 @@
 |   11   | Water Wheel	|       |Water wheels are machines that use the energy of flowing or falling water (or both) to turn a wheel. The axle of the turning wheel can then power other machines to do work. Water wheels were used throughout Europe during the Middle Ages (approximately 500 to 1500), as the main source of power for driving large machines.|[Water Wheels](https://www.forteachersforstudents.com.au/site/themed-curriculum/water-power/facts/)|
 |   12   | 	| Nuts and Bolts     |These are used to connect all the equipment's of the machine.|[Nuts & Bolts](http://ijsart.com/Content/PDFDocuments/IJSARTV3I1117780.pdf)
 |13|Arduino Mega |          | Arduino is an open-source platform used for building electronics projects. Arduino consists of both a physical programmable circuit board (often referred to as a microcontroller) and a piece of software, or IDE (Integrated Development Environment) that runs on your computer, used to write and upload computer code to the physical board.<p>The Arduino hardware and software was designed for designers, hackers, newbies, and anyone interested in creating interactive objects or environments.|[Arduino](https://learn.sparkfun.com/tutorials/what-is-an-arduino/all#introduction)|
-<p align="center">Table : 1<br>
+
  
 ## Observations :
 <b>1. Chain mechanism : </b><br>
@@ -94,7 +96,7 @@
 
 * It helps the rider to cover distances in a easier way with respect to his basis of interest.<br>
 
-<p align="center"><img src="https://keyassets.timeincuk.net/inspirewp/live/wp-content/uploads/sites/2/2014/12/Gear-article-main-pic-3.jpg" width="550" height="300">
+<p align="center"><img src="https://hackadaycom.files.wordpress.com/2018/03/gears-featured.jpg?w=646" width="550" height="300">
 <p align="center">Fig.7 : Gear
 
 <b>3. Signal receiver in Television : </b><br>
