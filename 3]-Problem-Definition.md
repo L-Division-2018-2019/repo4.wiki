@@ -26,7 +26,7 @@ Brainstorming and basic literature survey helps the design team to understand th
 |Sl.No| Observation and from Lit.Survey| Requirements |
 |-----| -------------------------------| ------------ |
 |1.|The user should be able to use the robot easily(user friendly) and the robot must not be bulky|The total weight of the robot should range between 1.5 to 2.5 kg's|
-|2.|Users require a strong robot.|The robot should be prugged.|
+|2.|Users require a strong robot.|The robot should be rugged.|
 |3.|Users require a good battery backup of the robot.|The robot should be able to work continuously and efficiently for minimum 3 hours.|
 |4.|Considering the cost of all the components that are used in the product, this was the estimated price.|The total project should be in the range of 3500/- to 4000/-Rupees.|<br>
 
