@@ -25,7 +25,7 @@ Brainstorming and basic literature survey helps the design team to understand th
 
 |Sl.No| Observation and from Lit.Survey| Requirements |
 |-----| -------------------------------| ------------ |
-|1.|The user should be able to use the robot easily(user friendly) and the robot must not be bulky|The total weight of the robot should not exceed about 4.5kg's|
+|1.|The user should be able to use the robot easily(user friendly) and the robot must not be bulky|The total weight of the robot should range between 1.5 to 2.5 kg's|
 |2.|Users require a strong robot.|The robot should be prugged.|
 |3.|Users require a good battery backup of the robot.|The robot should be able to work continuously and efficiently for minimum 3 hours.|
 |4.|Considering the cost of all the components that are used in the product, this was the estimated price.|The total project should be in the range of 3500/- to 4000/-Rupees.|<br>
@@ -58,14 +58,14 @@ Brainstorming and basic literature survey helps the design team to understand th
 ### "Design a beach cleaning robot which has the ability to float on the surface of the water.It should have a good battery backup, affordable and should be easy to maintain". 
 
 ### 1.2 Identify constraints
-<p>1. Weight of the product shouldn't exceed 4.5 kg's.
+<p>1. Weight of the product shouldn't exceed 2.5 kg's.
 <p>2. The cost of the robot should not exceed Rs.4000-4500.
 <p>3. The project should be completed by within months.
 <p>4. The dimensions should be approximately equal to (1.5ft*1ft*0.8ft).
 <p>5. The collected waste should weigh around 500-700 grams.
 
 ### Problem definition version 1.2
-### "Design a beach cleaning robot which has the ability to float on the surface of the water.It should have a good battery backup, affordable and should be easy to maintain.The robot must approximately weigh upto 4.5 kg's and should not cost more than Rs 4500. The dimensions of the robot must approximately equal to 1.5ft*1ft*0.8ft. The project must be completed within 3 months."
+### "Design a beach cleaning robot which has the ability to float on the surface of the water.It should have a good battery backup, affordable and should be easy to maintain.The robot must approximately weigh upto 2.5 kg's and should not cost more than Rs 4500. The dimensions of the robot must approximately equal to 1.5ft*1ft*0.8ft. The project must be completed within 3 months."
 
 ### 1.3 Identify Functions
 <p>1. The robot should be able to collect the waste floating on the water.
@@ -73,4 +73,4 @@ Brainstorming and basic literature survey helps the design team to understand th
 <p?3. It should move as controlled.
 
 ### Problem definition version 1.3
-### "Design a beach cleaning robot which has the ability to float on the surface of the water.It should have a good battery backup, affordable and should be easy to maintain.The robot must approximately weigh upto 4.5 kg's and should not cost more than Rs 4500. The dimensions of the robot must approximately equal to 1.5ft*1ft*0.8ft. The project must be completed within 3 months.The robot should collect the waste floating on the water and store it in the container and move as controlled by the user."
+### "Design a beach cleaning robot which has the ability to float on the surface of the water.It should have a good battery backup, affordable and should be easy to maintain.The robot must approximately weigh upto 2.5 kg's and should not cost more than Rs 4500. The dimensions of the robot must approximately equal to 1.5ft*1ft*0.8ft. The project must be completed within 3 months.The robot should collect the waste floating on the water and store it in the container and move as controlled by the user."
