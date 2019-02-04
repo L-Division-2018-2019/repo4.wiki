@@ -2,7 +2,7 @@
 ## Case Study
 ### 1. Need Statement : **BEACH CLEANING ROBOT**
 ### 2. Designers : Raksha Burli [1209] , Rishabh Gautam [1211], Ritesh Honnalli [1212], Savitri Khyadad [1235]
-### 3. Clients : Prof. Kaushik, Prof. Deepa, Prof. Neha, Prof. Sushama
+### 3. Clients : Prof. Kaushik, Prof. Deepa, Prof. Neha, Prof. Sushma
 ### 4. Users : Government
 |Sl.No| Questions | This question helps the designer to identify : |
 |-----| ------------- | ------------------------------------------ |
