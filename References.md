@@ -1,10 +1,19 @@
 ## Links refereed : 
-[1](https://img.newatlas.com/chicago-river-trash-robot-1.png?auto=format%2Ccompress&ch=Width%2CDPR&fit=crop&h=347&q=60&rect=0%2C49%2C1184%2C666&w=616&s=72ad2501ee0b8e27061a51b6c78429c1)
-[2](https://watermanagementtech.com/wp-content/uploads/2016/07/SCAVENGER-DIAGRAM-1024x580.jpg)
-[3](https://cdn11.bigcommerce.com/s-94ve5l/images/stencil/500x659/products/99/171/HarvesterPulling__65564.1404794981.jpg?)
-[4](https://www.weedooboats.com/wp-content/uploads/2015/09/weedoo-portable-conveyor.jpg)
-[5](https://www.aquaticcontrol.co.uk/wp-content/uploads/2017/03/6520-Weed-Harvester-3.jpg)
-[6](https://www.instructables.com/id/PANDA-THE-ULTIMATE-CLEANING-ROBOT/)
-[7](https://www.instructables.com/id/Vacuum-Cleanin-RC-Robot/)
-[8](https://www.explainthatstuff.com/outboardmotors.html)
-[9](https://en.wikipedia.org/wiki/Gear)
+
+* (https://img.newatlas.com/chicago-river-trash-robot-1.png?auto=format%2Ccompress&ch=Width%2CDPR&fit=crop&h=347&q=60&rect=0%2C49%2C1184%2C666&w=616&s=72ad2501ee0b8e27061a51b6c78429c1)<br>
+
+* (https://watermanagementtech.com/wp-content/uploads/2016/07/SCAVENGER-DIAGRAM-1024x580.jpg)<br>
+
+* (https://cdn11.bigcommerce.com/s-94ve5l/images/stencil/500x659/products/99/171/HarvesterPulling__65564.1404794981.jpg?)<br>
+
+* (https://www.weedooboats.com/wp-content/uploads/2015/09/weedoo-portable-conveyor.jpg)<br>
+
+* (https://www.aquaticcontrol.co.uk/wp-content/uploads/2017/03/6520-Weed-Harvester-3.jpg)<br>
+
+* (https://www.instructables.com/id/PANDA-THE-ULTIMATE-CLEANING-ROBOT/)<br>
+
+* (https://www.instructables.com/id/Vacuum-Cleanin-RC-Robot/)<br>
+
+* (https://www.explainthatstuff.com/outboardmotors.html)<br>
+
+* (https://en.wikipedia.org/wiki/Gear)<br>
