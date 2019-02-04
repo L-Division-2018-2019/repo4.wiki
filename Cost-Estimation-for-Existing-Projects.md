@@ -1,1 +1,0 @@
-The cost of estimation for the existing solution generally ranges from Rs.69,970/- to Rs.3,49,850 according to the survey of the smale scale weed harvester.
