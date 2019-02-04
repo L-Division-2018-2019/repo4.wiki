@@ -149,8 +149,8 @@ in a container.
 <p align="center">Fig.13 : Fish Nets<br>
 
 ## Cost Estimation :
-<p>The cost of the existing solution ranges from Rs.69,970/- to Rs.3,49,850 according to the survey of the smale scale weed harvester.
-
+<p>The cost of the existing solutions ranges from Rs.69,970/- to Rs.3,49,850 according to the survey of the smale scale weed harvester.
+<p>The cost estimation of our project is about Rs.4500/-to Rs.5000/-.
 
 
 
