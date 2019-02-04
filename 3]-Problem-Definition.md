@@ -2,18 +2,22 @@
 ## Case Study
 ### 1. Need Statement : **BEACH CLEANING ROBOT**
 ### 2. Designers : Raksha Burli [1209] , Rishabh Gautam [1211], Ritesh Honnalli [1212], Savitri Khyadad [1235]
-### 3. Clients : Deepa Madam
+### 3. Clients : Prof. Kaushik, Prof. Deepa, Prof. Neha, Prof. Sushama
 ### 4. Users : Government
 |Sl.No| Questions | This question helps the designer to identify : |
 |-----| ------------- | ------------------------------------------ |
 |1| Where will the robot be used(Water or shore)? | Objective  |
 |2| How should be the power backup of the robot?  | Objective   |
 |3| Should it be manually controlled or automatic?| Objective |
-|4| What is the time duration to complete the project? | Constraint |
-|5| What is the Budget of the product? | Constraint|
-|6| What should be the size of the product? | Constraint |
-|7| How should the robot collect the waste? | Function |
-|8| Where should the waste be stored?|Function|
+|4| Should the bot be able to clean waste and weeds underwater? |Objective |
+|5| What is the time duration to complete the project? | Constraint |
+|6| What is the Budget of the product? | Constraint|
+|7| What should be the size of the product? | Constraint |
+|8| What should be the weight of the product? |Constraint|
+|9| What is the average amount of waste that it should be able to collect at a time? |Constraint|
+|10| How should the robot collect the waste? | Function |
+|11| Should the waste be stored?|Function|
+|12| Should the robot move linearly or in random directions as controlled? |Function|
 <br>
 Brainstorming and basic literature survey helps the design team to understand the problem and helps to arrive at defining problem statement.
 <p>
@@ -32,6 +36,7 @@ Brainstorming and basic literature survey helps the design team to understand th
 <p>3. The product should be able to float on the water surface easily.
 <p>4. The product should be safe to perform all the operations.
 <p>5. The product should be durable.
+<p>6. It should just float on the surface of the water.
 
 ### 1.2 Prioritize the identified design objectives.
 <p>Priority among various objectives is set through a technique called pair wise comparison chart(PCC)<br>
@@ -57,6 +62,7 @@ Brainstorming and basic literature survey helps the design team to understand th
 <p>2. The cost of the robot should not exceed Rs.4000-4500.
 <p>3. The project should be completed by within months.
 <p>4. The dimensions should be approximately equal to (1.5ft*1ft*0.8ft).
+<p>5. The collected waste should weigh around 500-700 grams.
 
 ### Problem definition version 1.2
 ### "Design a beach cleaning robot which has the ability to float on the surface of the water.It should have a good battery backup, affordable and should be easy to maintain.The robot must approximately weigh upto 4.5 kg's and should not cost more than Rs 4500. The dimensions of the robot must approximately equal to 1.5ft*1ft*0.8ft. The project must be completed within 3 months."
@@ -64,6 +70,7 @@ Brainstorming and basic literature survey helps the design team to understand th
 ### 1.3 Identify Functions
 <p>1. The robot should be able to collect the waste floating on the water.
 <p>2. The waste collected should be stored in a container.
+<p?3. It should move as controlled.
 
 ### Problem definition version 1.3
-### "Design a beach cleaning robot which has the ability to float on the surface of the water.It should have a good battery backup, affordable and should be easy to maintain.The robot must approximately weigh upto 4.5 kg's and should not cost more than Rs 4500. The dimensions of the robot must approximately equal to 1.5ft*1ft*0.8ft. The project must be completed within 3 months.The robot should collect the waste floating on the water and store it in the container."
+### "Design a beach cleaning robot which has the ability to float on the surface of the water.It should have a good battery backup, affordable and should be easy to maintain.The robot must approximately weigh upto 4.5 kg's and should not cost more than Rs 4500. The dimensions of the robot must approximately equal to 1.5ft*1ft*0.8ft. The project must be completed within 3 months.The robot should collect the waste floating on the water and store it in the container and move as controlled by the user."
