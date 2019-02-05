@@ -19,7 +19,6 @@
 |11| Should the waste be stored?|Function|
 |12| Should the robot move linearly or in random directions as controlled? |Function|
 |13| How should it notify that collector is full?|Function|
-|14| 
 
 <br>
 Brainstorming and basic literature survey helps the design team to understand the problem and helps to arrive at defining problem statement.
@@ -28,10 +27,10 @@ Brainstorming and basic literature survey helps the design team to understand th
 
 |Sl.No| Observation and from Lit.Survey| Requirements |
 |-----| -------------------------------| ------------ |
-|1.|The user should be able to use the robot easily(user friendly) and the robot must not be bulky|The total weight of the robot should range between 1.5 to 2.5 kg's|
+|1.| Users would require the robot to collect various waste | The robot should be able to collect wastes like  leave, plastic wastes, food waste etc.|
+|1.|The user should be able to use the robot easily (user friendly) and the robot must not be bulky| It should be easily operatable. |
 |2.|Users require a strong robot.|The robot should be rugged.|
-|3.|Users require a good battery backup of the robot.|The robot should be able to work continuously and efficiently for minimum 3 hours.|
-|4.|Considering the cost of all the components that are used in the product, this was the estimated price.|The total project should be in the range of 3500/- to 4000/-Rupees.|<br>
+|3.|Considering the cost of all the components that are used in the product, this was the estimated price.|The total project should be in the range of 3500/- to 4000/-Rupees.|<br>
 
 ### 1.1 Prepare a list of design objectives 
 <p>1. The product should be affordable.
@@ -44,7 +43,7 @@ Brainstorming and basic literature survey helps the design team to understand th
 ### 1.2 Prioritize the identified design objectives.
 <p>Priority among various objectives is set through a technique called pair wise comparison chart(PCC)<br>
 
-|Objectives|Affordable|Floating ability|Battery backup|Easy maintenance|Score|
+|Objectives|Affordable|Floating ability|       |Easy maintenance|Score|
 |----------|----------|----------------|--------------|----------------|-----|
 |Affordable|****|0|0|1|1|
 |Floating ability|1|****|1|1|3|
