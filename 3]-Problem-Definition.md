@@ -18,7 +18,7 @@
 |10| How should the robot collect the waste? | Function |
 |11| Should the waste be stored?|Function|
 |12| Should the robot move linearly or in random directions as controlled? |Function|
-|13| How should it notify that collector is full?|Function|
+|13| How should it notify that waste collector is full?|Function|
 
 <br>
 Brainstorming and basic literature survey helps the design team to understand the problem and helps to arrive at defining problem statement.
@@ -27,8 +27,8 @@ Brainstorming and basic literature survey helps the design team to understand th
 
 |Sl.No| Observation and from Lit.Survey| Requirements |
 |-----| -------------------------------| ------------ |
-|1.| Users would require the robot to collect various waste | The robot should be able to collect wastes like  leave, plastic wastes, food waste etc.|
-|1.|The user should be able to use the robot easily (user friendly) and the robot must not be bulky| It should be easily operatable. |
+|1.| Users would require the robot to collect various wastes.| The robot should be able to collect wastes like  leaves, plastic wastes, food wastes etc.|
+|1.|The user should be able to use the robot easily (user friendly) and the robot must not be bulky| It should be easily operated easily as directed.|
 |2.|Users require a strong robot.|The robot should be rugged.|
 |3.|Considering the cost of all the components that are used in the product, this was the estimated price.|The total project should be in the range of 3500/- to 4000/-Rupees.|<br>
 
@@ -43,31 +43,30 @@ Brainstorming and basic literature survey helps the design team to understand th
 ### 1.2 Prioritize the identified design objectives.
 <p>Priority among various objectives is set through a technique called pair wise comparison chart(PCC)<br>
 
-|Objectives|Affordable|Floating ability|       |Easy maintenance|Score|
+|Objectives|Affordable|Floating ability| Working Time|Easy maintenance|Score|
 |----------|----------|----------------|--------------|----------------|-----|
 |Affordable|****|0|0|1|1|
 |Floating ability|1|****|1|1|3|
-|Battery backup|1|0|***|1|2|
+| Working Time |1|0|***|1|2|
 |Easy maintenance|0|0|0|****|0| 
 
 ### Rank the objectives in order of decreasing value of importance and the list is 
 <p>1. Floating Ability
-<p>2. Battery Backup
+<p>2. Working Time
 <p>3. Affordable
 <p>4. Easy maintenance 
 
 ### Problem Definition Version 1.1
-### "Design a beach cleaning robot which has less human interference and has the the ability to float on the surface of the water and collect leaves,plastic,foodwaste etc.It should have a good battery backup, affordable and should be easy to maintain". 
+### "Design a beach cleaning robot which has less human interference and has the the ability to float on the surface of the water and collect leaves,plastic,food wastes etc.It should have a good battery backup, should be affordable and should be easy to maintain.The robot should withstand extreme condition such as load exerted by waves etc." 
 
 ### 1.2 Identify constraints
-<p>1. Weight of the product shouldn't exceed 2.5 kg's.
+<p>1. Weight of the waste collected shouldn't exceed 700 grams.
 <p>2. The cost of the robot should not exceed Rs.4000-4500.
-<p>3. The project should be completed by within months.
-<p>4. The dimensions should be approximately equal to (1.5ftx1ftx0.8ft).
-<p>5. The collected waste should weigh around 500-700 grams.
+<p>3. The project should be completed by within 3 months.
+<p>4. The dimensions should be approximately equal to (1.5ftx1ftx0.8ft) because smaller robots are easy to maintain and can float on water.
 
 ### Problem definition version 1.2
-### "Design a beach cleaning robot which has less human interference and has the ability to float on the surface of the water and collect leaves ,plastic,foodwaste etc.It should have a good battery backup, affordable and should be easy to maintain.The robot must approximately weigh upto 2.5 kg's and should not cost more than Rs 4500. The dimensions of the robot must approximately equal to 1.5ft x 1ft x 0.8ft. The project must be completed within 3 months."
+### "Design a beach cleaning robot which has less human interference and has the ability to float on the surface of the water and collect leaves ,plastic,food waste etc.It should have a good battery backup, affordable and should be easy to maintain.The robot should withstand extreme condition such as load exerted by waves etc.The waste collected by the robot must not exceed 700 grams .The robot must not cost more than Rs 4500. The dimensions of the robot must approximately equal to 1.5ft x 1ft x 0.8ft. The project must be completed within 3 months."
 
 ### 1.3 Identify Functions
 <p>1. The robot should be able to collect the waste floating on the water.
@@ -76,4 +75,4 @@ Brainstorming and basic literature survey helps the design team to understand th
 <p>4. It should notify when the waste container if full.
 
 ### Problem definition version 1.3
-### "Design a beach cleaning robot which has the ability to float on the surface of the water.It should have a good battery backup, affordable and should be easy to maintain.The robot must approximately weigh upto 2.5 kg's and should not cost more than Rs 4500. The dimensions of the robot must approximately equal to 1.5ft x 1ft x 0.8ft. The project must be completed within 3 months.The robot should collect the waste floating on the water and store it in the container and move as controlled by the user."
+### "Design a beach cleaning robot which has less human interference and has the ability to float on the surface of the water and collect wastes like leaves,plastic wastes,food wastes etc.It should have a good battery backup, affordable and should be easy to maintain.The robot should withstand extreme condition such as load exerted by waves etc.The waste collected by the robot must not exceed 700 grams and should not cost more than Rs 4500. The dimensions of the robot must approximately equal to 1.5ft x 1ft x 0.8ft. The project must be completed within 3 months.The robot should collect the waste floating on the water and store it in the container and move as controlled by the user.The robot should notify when the waste container is full."
