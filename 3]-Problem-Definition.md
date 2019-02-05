@@ -19,6 +19,7 @@
 |11| Should the waste be stored?|Function|
 |12| Should the robot move linearly or in random directions as controlled? |Function|
 |13| How should it notify that collector is full?|Function|
+|14| 
 
 <br>
 Brainstorming and basic literature survey helps the design team to understand the problem and helps to arrive at defining problem statement.
