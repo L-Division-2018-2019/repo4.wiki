@@ -7,7 +7,7 @@
 |Sl.No| Questions | This question helps the designer to identify : |
 |-----| ------------- | ------------------------------------------ |
 |1| Where will the robot be used(Water or shore)? | Objective  |
-|2| How should be the power backup of the robot?  | Objective   |
+|2| What all waste should the robot clean ?| Objective   |
 |3| Should it be manually controlled or automatic?| Objective |
 |4| Should the bot be able to clean waste and weeds underwater? |Objective |
 |5| What is the time duration to complete the project? | Constraint |
@@ -18,6 +18,8 @@
 |10| How should the robot collect the waste? | Function |
 |11| Should the waste be stored?|Function|
 |12| Should the robot move linearly or in random directions as controlled? |Function|
+|13| How should it notify that collector is full?|Function|
+
 <br>
 Brainstorming and basic literature survey helps the design team to understand the problem and helps to arrive at defining problem statement.
 <p>
@@ -32,11 +34,12 @@ Brainstorming and basic literature survey helps the design team to understand th
 
 ### 1.1 Prepare a list of design objectives 
 <p>1. The product should be affordable.
-<p>2. It should have a good battery backup.
+<p>2. It should collect the leaves, plastic and Other food waste floating on water. 
 <p>3. The product should be able to float on the water surface easily.
-<p>4. The product should be safe to perform all the operations.
-<p>5. The product should be durable.
+<p>4. The product should be have less Human interference.
+<p>5. The robot should withstand extreme condition such as load exerted by waves etc.
 <p>6. It should just float on the surface of the water.
+<p>7. It should not harm the aquatic life.
 
 ### 1.2 Prioritize the identified design objectives.
 <p>Priority among various objectives is set through a technique called pair wise comparison chart(PCC)<br>
