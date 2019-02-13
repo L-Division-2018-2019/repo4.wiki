@@ -11,10 +11,8 @@
 3. Storing the collected waste.
 4. Notify when the waste stored in container is full.
 
-# Functional Tree : 
-![Functional](https://user-images.githubusercontent.com/46890460/52691817-153eb680-2f88-11e9-9630-f160fc3a67e6.png)
+## Functional Tree : 
+![Tree](https://user-images.githubusercontent.com/46890460/52722409-88204f80-2fd1-11e9-8ca9-53f7b020cd0f.png)
 
-## Glass Box Representation : 
-![Glass Box](https://user-images.githubusercontent.com/46890460/52692076-e83ed380-2f88-11e9-9d7b-add832769ab3.png)
-
-
+## Glass Box Representation :
+![Glass](https://user-images.githubusercontent.com/46890460/52722452-a2f2c400-2fd1-11e9-9685-0b4e1627df37.png)
