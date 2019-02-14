@@ -16,9 +16,11 @@
 
 ## Glass Box Representation :
 ![Glass](https://user-images.githubusercontent.com/46890460/52722452-a2f2c400-2fd1-11e9-9685-0b4e1627df37.png)
+
+## Morphological Chart
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |----|----|----|-----|----|
-|1.  |||||
-|2.  |||||
-|3.  |||||
-|4.  |||||
+|1. FLoating|Its Architecture helps to float on water|Floating tubes|Horizontal Bars|Cylindrical Tubes|
+|2. Collecting|Nets are attached to boxes|Dozer lifting|Conveyor Belt|Hock Conveyor|
+|3. Storing|||||
+|4. Notification Alert|||||
