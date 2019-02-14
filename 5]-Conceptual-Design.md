@@ -26,4 +26,4 @@
 |1. Floating  |                          |Floating tubes|Horizontal Bars||
 |2. Collecting|                          |Dozer lifting |Conveyor Belt  ||
 |3. Storage|                             |Container     |Container      ||
-|4. Notification Alert|                  |beep sound    |beep sound     ||
+|4. Notification Alert| Beep Sound       |Beep sound    |Beep sound     |Beep sound|
