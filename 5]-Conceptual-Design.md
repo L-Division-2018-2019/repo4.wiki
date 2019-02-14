@@ -11,7 +11,7 @@
 ## Functions : 
 1. Floating on the surface of the water.
 2. Collecting the floating waste.
-3. Storing the collected waste.
+3. Transferring the collected waste.
 4. Notify when the waste stored in container is full.
 
 ## Functional Tree : 
@@ -23,7 +23,7 @@
 ## Morphological Chart
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |---------|------|------|------|------|
-|1. FLoating  |                          |Floating tubes|Horizontal Bars||
+|1. Floating  |                          |Floating tubes|Horizontal Bars||
 |2. Collecting|                          |Dozer lifting |Conveyor Belt  ||
-|3. Storing   |                          |              |               ||
+|3. Storage|                             |Container     |Container      ||
 |4. Notification Alert|                  |beep sound    |beep sound     ||
