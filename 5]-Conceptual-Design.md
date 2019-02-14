@@ -1,9 +1,12 @@
 # BLACK BOX MODEL : 
+
 |Inputs|Outputs|
 |------|-------|
 |1. Energy (Electrical Energy)| 1. Energy (Sound and light)|
 |2. Material (Floating Waste)|2. Material (Collected Waste)|
 |3. Data (Direction for movement)| 3. Data (Notification alert)|
+
+![black box](https://user-images.githubusercontent.com/46890460/52760326-20035500-3035-11e9-90a4-1e213852320b.png)
 
 ## Functions : 
 1. Floating on the surface of the water.
