@@ -16,3 +16,9 @@
 
 ## Glass Box Representation :
 ![Glass](https://user-images.githubusercontent.com/46890460/52722452-a2f2c400-2fd1-11e9-9685-0b4e1627df37.png)
+|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
+|----|----|----|-----|----|
+|1.  |||||
+|2.  |||||
+|3.  |||||
+|4.  |||||
