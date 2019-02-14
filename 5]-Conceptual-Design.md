@@ -22,8 +22,8 @@
 
 ## Morphological Chart
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
-|----|----|----|-----|----|
-|1. FLoating|Its Architecture helps to float on water|Floating tubes|Horizontal Bars|Cylindrical Tubes|
-|2. Collecting|Nets are attached to boxes|Dozer lifting|Conveyor Belt|Hock Conveyor|
-|3. Storing|||||
-|4. Notification Alert|||||
+|---------|------|------|------|------|
+|1. FLoating  |                          |Floating tubes|Horizontal Bars||
+|2. Collecting|                          |Dozer lifting |Conveyor Belt  ||
+|3. Storing   |                          |              |               ||
+|4. Notification Alert|                  |beep sound    |beep sound     ||
