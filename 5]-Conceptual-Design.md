@@ -1,4 +1,4 @@
-# BLACK BOX MODEL : 
+## BLACK BOX MODEL : 
 
 |Inputs|Outputs|
 |------|-------|
@@ -15,7 +15,7 @@
 4. Notify when the waste stored in container is full.
 
 ## Functional Tree : 
-![Tree](https://user-images.githubusercontent.com/46890460/52722409-88204f80-2fd1-11e9-8ca9-53f7b020cd0f.png)
+![tree](https://user-images.githubusercontent.com/46890460/52761495-96a25180-3039-11e9-8d63-fa9f881f191a.png)
 
 ## Glass Box Representation :
 ![Glass](https://user-images.githubusercontent.com/46890460/52722452-a2f2c400-2fd1-11e9-9685-0b4e1627df37.png)
