@@ -18,7 +18,7 @@
 ![tree](https://user-images.githubusercontent.com/46890460/52761495-96a25180-3039-11e9-8d63-fa9f881f191a.png)
 
 ## Glass Box Representation :
-![Glass](https://user-images.githubusercontent.com/46890460/52722452-a2f2c400-2fd1-11e9-9685-0b4e1627df37.png)
+![glassbox](https://user-images.githubusercontent.com/46890460/52762194-8cce1d80-303c-11e9-880a-e3301ef9bf6e.png)
 
 ## Morphological Chart
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
