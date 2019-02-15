@@ -23,7 +23,8 @@
 ## Morphological Chart
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |---------|------|------|------|------|
-|1. Floating  |                          |Floating tubes|Horizontal Bars||
-|2. Collecting|                          |Dozer lifting |Conveyor Belt  ||
-|3. Storage|                             |Container     |Container      ||
+|1. Floating  |   Cylindrical Bars                      |Floating tubes|Horizontal Bars| Cans|
+|2. Collecting|    Mesh & Container                     |Dozer lifting |Conveyor Belt  |Hook system|
+|3. Storage| Container                            |Container     |Container      | Container|
 |4. Notification Alert| Beep Sound       |Beep sound    |Beep sound     |Beep sound|
+
