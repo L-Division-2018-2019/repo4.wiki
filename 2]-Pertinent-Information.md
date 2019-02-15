@@ -1,6 +1,3 @@
-# Project on Beach Cleaning Robot
-<p>As a part of sustainable development initiative, Government of India is very keen on building a machine which will be used for cleaning beaches.<br>
-
 ## Overview :
 <p>Due to lack of circulation, water can become more contaminated. To ensure clean and safe drinking  water, regular cleaning of the water bodies has to be taken care of. This task is difficult for the human population to carry out and thus the only convenient way is through robot.
 <p>The mechanism of the robot should be such that it should be able to carry out the task of removing waste materials present on the surface of the water. It must be taken care that the robot used should be completely Eco-friendly and must neither harm the aquatic life nor contaminate the water.<br>
