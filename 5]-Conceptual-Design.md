@@ -1,10 +1,10 @@
 ## BLACK BOX MODEL : 
 
-|Inputs|Outputs|
-|------|-------|
-|1. Energy (Electrical Energy)| 1. Energy (Sound and light)|
-|2. Material (Floating Waste)|2. Material (Collected Waste)|
-|3. Data (Direction for movement)| 3. Data (Notification alert)|
+|Sl.No.|Inputs|Outputs|
+|--|------|-------|
+|1.|Energy (Electrical Energy)|Energy (Sound and light)|
+|2.|Material (Floating Waste)|Material (Collected Waste)|
+|3.|Data (Direction for movement)|Data (Notification alert)|
 
 ![black box](https://user-images.githubusercontent.com/46890460/52760326-20035500-3035-11e9-90a4-1e213852320b.png)
 
@@ -27,4 +27,17 @@
 |2. Collecting|    Mesh & Container                     |Dozer lifting |Conveyor Belt  |Hook system|
 |3. Storage| Container                            |Container     |Container      | Container|
 |4. Notification Alert| Beep Sound       |Beep sound    |Beep sound     |Beep sound|
+
+## Concept Design [1] :
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/52873419-f9e4ce80-3174-11e9-83d7-bf5528de3ae4.jpg">
+
+## Concept Design [2] :
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/52873434-02d5a000-3175-11e9-8994-d9ff189331e2.jpg">
+
+## Concept Design [3] :
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/52873438-049f6380-3175-11e9-98d0-cfa9dc4f5539.jpg">
+
+## Concept Design [4] :
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/52873439-049f6380-3175-11e9-87ee-a23e1a9757c5.jpg">
+
 
