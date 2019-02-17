@@ -83,49 +83,39 @@
 
 ## Clustering of sub function and function into sub system : 
 ### Identified list of Sub Systems :
-1. 
-2.
-3.
-4.
+1. Movement
+2. Collection of waste
+3. Notification
+
 ## Functional Tree vs Component hierarchy :
 ## System Interaction details table :
 <p><b>1. Sub System 1</b>
 
-|Interacts with -->|Sub System 2|Sub System 3|Sub System 4|
-|--|--|--|--|
-|Energy Interaction|--|--|--|
-|Data Interaction|--|--|--|
-|Material Interaction|--|--|--|
-|Spatial Interaction|--|--|--|
+|Interacts with -->|Sub System 2|Sub System 3|
+|--|--|--|
+|Energy Interaction|No|No|
+|Data Interaction|Yes|No|
+|Material Interaction|Yes|No|
+|Spatial Interaction|No|No|
 
 <br>
 <p><b>2. Sub System 2</b>
 
-|Interacts with -->|Sub System 1|Sub System 3|Sub System 4|
-|--|--|--|--|
-|Energy Interaction|--|--|--|
-|Data Interaction|--|--|--|
-|Material Interaction|--|--|--|
-|Spatial Interaction|--|--|--|
+|Interacts with -->|Sub System 1|Sub System 3|
+|--|--|--|
+|Energy Interaction|No|No|
+|Data Interaction|Yes|Yes|
+|Material Interaction|No|Yes|
+|Spatial Interaction|No|No|
 
 <br>
 <p><b>3. Sub System 3</b>
 
-|Interacts with -->|Sub System 1|Sub System 2|Sub System 4|
-|--|--|--|--|
-|Energy Interaction|--|--|--|
-|Data Interaction|--|--|--|
-|Material Interaction|--|--|--|
-|Spatial Interaction|--|--|--|
-
-<br>
-<p><b>4. Sub System 4</b>
-
-|Interacts with -->|Sub System 1|Sub System 2|Sub System 3|
-|--|--|--|--|
-|Energy Interaction|--|--|--|
-|Data Interaction|--|--|--|
-|Material Interaction|--|--|--|
-|Spatial Interaction|--|--|--|
+|Interacts with -->|Sub System 1|Sub System 2|
+|--|--|--|
+|Energy Interaction|No|No|
+|Data Interaction|No|No|
+|Material Interaction|No|Yes|
+|Spatial Interaction|No|No|
 
 <br>
