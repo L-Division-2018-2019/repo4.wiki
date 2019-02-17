@@ -78,7 +78,7 @@
 <br> 
 
 ## The Best Concept Selected :
-### Design No. ___
+### Design No : 3
 <p align="center"><img src="https://user-images.githubusercontent.com/44278020/52873438-049f6380-3175-11e9-98d0-cfa9dc4f5539.jpg" height="500" width="700">
 
 ## Clustering of sub function and function into sub system : 
