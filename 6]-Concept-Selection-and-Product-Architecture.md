@@ -44,36 +44,36 @@
 
 |Objective|Score Given|Justification|
 |--|--|--|
-|Cost|--|--|
-|Safety|+|--|
-|Floating Ability|-|--|
-|Load Limitation|++|--|
-|Portability|-|--|
-|Use of Standard Parts|-|--|
+|Cost|--|Use of propellers and the dozer is expensive when compared to other designs.|
+|Safety|+|The design does not involve usage of any any sharp parts or any thing that causes harm.|
+|Floating Ability|-|Since there is a usage of dozer which might be heavy the robot might not be float that easily.|
+|Load Limitation|++|Since the container used has much storage capacity,more garbage can be stored.|
+|Portability|-|The robot might be heavy due to dozer.|
+|Use of Standard Parts|-|Parts are not easily available.|
 
 <br> 
 <p><b>1. Design Idea [3] :</b>
 
 |Objective|Score Given|Justification|
 |--|--|--|
-|Cost|-|--|
-|Safety|++|--|
-|Floating Ability|-|--|
-|Load Limitation|++|--|
-|Portability|-|--|
-|Use of Standard Parts|+|--|
+|Cost|-| |
+|Safety|++|Parts used does not cause any sort of harm.|
+|Floating Ability|-|When compared to datum floating ability is less since it involves more number of parts.|
+|Load Limitation|++|The container used can store enough waste without causing it to sink.|
+|Portability|-|Since it is a bit larger compared to datum carrying it might be difficult.   |
+|Use of Standard Parts|+|Parts used are easily available.|
 
 <br> 
 <p><b>1. Design Idea [4] :</b>
 
 |Objective|Score Given|Justification|
 |--|--|--|
-|Cost|-|--|
-|Safety|-|--|
-|Floating Ability|-|--|
-|Load Limitation|+|--|
-|Portability|-|--|
-|Use of Standard Parts|-|--|
+|Cost|-|Use of the hooks causes might be expensive.|
+|Safety|-|Usage of hooks might be harmful when not handled carefully.|
+|Floating Ability|-|Compared to datum its floating ability is less.|
+|Load Limitation|+|Can store enough waste without causing the robot to sink.|
+|Portability|-||
+|Use of Standard Parts|-|Parts used are not available easily.|
 
 <br> 
 
