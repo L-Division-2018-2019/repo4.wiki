@@ -56,7 +56,7 @@
 
 |Objective|Score Given|Justification|
 |--|--|--|
-|Cost|-| |
+|Cost|-|It works on Conveyor mechanism which makes the project a bit expensive than Datum|
 |Safety|++|Parts used do not cause any sort of harm.|
 |Floating Ability|-|When compared to datum floating ability is less since it involves more number of parts.|
 |Load Limitation|++|The container used can store enough waste without causing the robot to sink.|
@@ -72,7 +72,7 @@
 |Safety|-|Usage of hooks might be harmful when not handled carefully.|
 |Floating Ability|-|Compared to datum its floating ability is less.|
 |Load Limitation|+|Can store enough waste without causing the robot to sink.|
-|Portability|-||
+|Portability|-|Use of hooks makes them much heavier and less portable|
 |Use of Standard Parts|-|Parts used are not available easily.|
 
 <br> 
