@@ -81,13 +81,16 @@
 ### Design No : 3
 <p align="center"><img src="https://user-images.githubusercontent.com/44278020/52873438-049f6380-3175-11e9-98d0-cfa9dc4f5539.jpg" height="500" width="700">
 
-## Clustering of sub function and function into sub system : 
+## Clustering of Sub-function and Functions into Subsystem in glass box :
+![](https://user-images.githubusercontent.com/44278020/52934325-1e5ec780-337c-11e9-81d9-adc2d22a8841.png)
+  
 ### Identified list of Sub Systems :
 1. Movement
 2. Collection of waste
 3. Notification
 
 ## Functional Tree vs Component hierarchy :
+![Sub](https://user-images.githubusercontent.com/44278020/52934167-a55f7000-337b-11e9-89f4-1d07b40cfca9.png)
 ## System Interaction details table :
 <p><b>1. Sub System 1</b>
 
