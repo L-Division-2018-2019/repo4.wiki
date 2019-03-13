@@ -88,37 +88,48 @@
 1. Movement
 2. Collection of waste
 3. Notification
+4. Control Unit
 
 ## Functional Tree vs Component hierarchy :
 ![Sub](https://user-images.githubusercontent.com/44278020/52934167-a55f7000-337b-11e9-89f4-1d07b40cfca9.png)
 ## System Interaction details table :
 <p><b>1. Sub System 1</b>
 
-|Interacts with -->|Sub System 2|Sub System 3|
-|--|--|--|
-|Energy Interaction|No|No|
-|Data Interaction|Yes|No|
-|Material Interaction|Yes|No|
-|Spatial Interaction|No|No|
+|Interacts with -->|Sub System 2|Sub System 3|Sub system 4|
+|--|--|--|--|
+|Energy Interaction|No|No|No|
+|Data Interaction|Yes|No|Yes|
+|Material Interaction|Yes|No|No|
+|Spatial Interaction|No|No|No|
 
 <br>
 <p><b>2. Sub System 2</b>
 
-|Interacts with -->|Sub System 1|Sub System 3|
-|--|--|--|
-|Energy Interaction|No|No|
-|Data Interaction|Yes|Yes|
-|Material Interaction|No|Yes|
-|Spatial Interaction|No|No|
+|Interacts with -->|Sub System 1|Sub System 3|Sub system 4|
+|--|--|--|--|
+|Energy Interaction|No|No|Yes|
+|Data Interaction|Yes|Yes|Yes|
+|Material Interaction|No|Yes|No|
+|Spatial Interaction|No|No|No|
 
 <br>
 <p><b>3. Sub System 3</b>
 
-|Interacts with -->|Sub System 1|Sub System 2|
-|--|--|--|
-|Energy Interaction|No|No|
-|Data Interaction|No|No|
-|Material Interaction|No|Yes|
-|Spatial Interaction|No|No|
+|Interacts with -->|Sub System 1|Sub System 2|Sub System 4|
+|--|--|--|--|
+|Energy Interaction|No|No|No|
+|Data Interaction|No|No|Yes|
+|Material Interaction|No|Yes|No|
+|Spatial Interaction|No|No|No|
+
 
 <br>
+<p><b>3. Sub System 4</b>
+
+|Interacts with -->|Sub System 1|Sub System 2|Sub system 3|
+|--|--|--|--|
+|Energy Interaction|No|No|No|
+|Data Interaction|No|No|Yes|
+|Material Interaction|No|Yes|No|
+|Spatial Interaction|No|No|No|
+
