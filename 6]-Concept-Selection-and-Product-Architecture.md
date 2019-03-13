@@ -82,7 +82,7 @@
 <p align="center"><img src="https://user-images.githubusercontent.com/44278020/52873438-049f6380-3175-11e9-98d0-cfa9dc4f5539.jpg" height="500" width="700">
 
 ## Clustering of Sub-function and Functions into Subsystem in glass box :
-![](https://user-images.githubusercontent.com/44278020/52934325-1e5ec780-337c-11e9-81d9-adc2d22a8841.png)
+![](https://user-images.githubusercontent.com/46986612/54295023-4be40d00-45d8-11e9-8820-e28b96bd17bd.png)
   
 ### Identified list of Sub Systems :
 1. Movement
