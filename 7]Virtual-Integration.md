@@ -9,10 +9,8 @@
 |1.|Tube|PVC|350 mm*750 mm|2|Cutting|
 |2.|Caps|Aluminium|80 mm*20 mm|4|Cutting and bending|
 |3.|Propellers|Plastic||2|Cutting|
-|||||||
 |4.|Conveyor Belt|Rubber|240 mm* 85 mm* 5 mm|1|
 |5.|Shaft|PVC|145 mm 40 mm(Bigger)<p>20 mm*220 mm(smaller)<p>Rough surface and high strength|2 each|Cutting|
-|||||||
 |6.|Micro Controller| --- | Arduino Mega 2560 | 1|--|
 |7|Gear Motor|---| For Conveyor | 1 | ---|
 |8|DC Motor | ---|For Movement | 2 | ---|
@@ -25,4 +23,4 @@
 |15|Piezo Buzzer|---|For Beep Sound|1|---|
 |16|Jumpers Wires|---|Connecting Wires|25|---|
 |17|Battery|---| (Around 12 V)(To be decided)| 1|--- |
-
+|18|Control Box|Acrylic Sheet| 220mm * 150mm size of acrylic sheet to design the control unit box|1|Cutting and Bending
