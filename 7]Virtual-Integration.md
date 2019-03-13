@@ -13,5 +13,16 @@
 |4.|Conveyor Belt|Rubber|240 mm* 85 mm* 5 mm|1|
 |5.|Shaft|PVC|145 mm 40 mm(Bigger)<p>20 mm*220 mm(smaller)<p>Rough surface and high strength|2 each|Cutting|
 |||||||
-|6.|
+|6.|Micro Controller| --- | Arduino Mega 2560 | 1|--|
+|7|Gear Motor|---| For Conveyor | 1 | ---|
+|8|DC Motor | ---|For Movement | 2 | ---|
+|9|2 Channel Relay|---|For DC Motor |2|---|
+|10|1 Channel Relay|---|For Conveyor Motor|1|---|
+|11|HC 05 | --- |Bluetooth Mobile | 1|---|
+|12|Ultra Sonic Sensor|---|Waste Collecting|1|---|
+|13|IR Sensor|---|Obstacle Detection|2|---|
+|14|Breadboard|---|For connections|1|---|
+|15|Piezo Buzzer|---|For Beep Sound|1|---|
+|16|Jumpers Wires|---|Connecting Wires|25|---|
+|17|Battery|---| (Around 12 V)(To be decided)| 1|--- |
 
