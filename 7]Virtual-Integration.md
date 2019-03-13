@@ -9,7 +9,7 @@
 |1.|Tube|PVC|350 mm*750 mm|2|Cutting|
 |2.|Caps|Aluminium|80 mm*20 mm|4|Cutting and bending|
 |3.|Propellers|Plastic||2|Cutting|
-|4.|Conveyor Belt|Rubber|240 mm* 85 mm* 5 mm|1|
+|4.|Conveyor Belt|Rubber|240 mm* 85 mm* 5 mm|1|---|
 |5.|Shaft|PVC|145 mm 40 mm(Bigger)<p>20 mm*220 mm(smaller)<p>Rough surface and high strength|2 each|Cutting|
 |6.|Micro Controller| --- | Arduino Mega 2560 | 1|--|
 |7|Gear Motor|---| For Conveyor | 1 | ---|
