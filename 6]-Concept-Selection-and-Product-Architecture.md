@@ -98,8 +98,8 @@
 |Interacts with -->|Sub System 2|Sub System 3|Sub system 4|
 |--|--|--|--|
 |Energy Interaction|No|No|No|
-|Data Interaction|Yes|No|Yes|
-|Material Interaction|Yes|No|No|
+|Data Interaction|No|No|Yes|
+|Material Interaction|No|No|No|
 |Spatial Interaction|No|No|No|
 
 <br>
@@ -107,8 +107,8 @@
 
 |Interacts with -->|Sub System 1|Sub System 3|Sub system 4|
 |--|--|--|--|
-|Energy Interaction|No|No|Yes|
-|Data Interaction|Yes|Yes|Yes|
+|Energy Interaction|No|No|No|
+|Data Interaction|No|Yes|Yes|
 |Material Interaction|No|Yes|No|
 |Spatial Interaction|No|No|No|
 
@@ -130,6 +130,6 @@
 |--|--|--|--|
 |Energy Interaction|No|No|No|
 |Data Interaction|No|No|Yes|
-|Material Interaction|No|Yes|No|
+|Material Interaction|No|No|No|
 |Spatial Interaction|No|No|No|
 
