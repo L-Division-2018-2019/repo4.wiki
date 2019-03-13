@@ -12,5 +12,6 @@
 |||||||
 |4.|Conveyor Belt|Rubber|240 mm* 85 mm* 5 mm|1|
 |5.|Shaft|PVC|145 mm 40 mm(Bigger)<p>20 mm*220 mm(smaller)<p>Rough surface and high strength|2 each|Cutting|
-|10.|
+|||||||
+|6.|
 
