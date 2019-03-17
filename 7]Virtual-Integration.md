@@ -1,9 +1,28 @@
-### Assembly of the 3-D Modelling of the Entire System
-### Flow Chart of the Entire System
-![Flowchart](https://user-images.githubusercontent.com/46986612/54289837-df651000-45cf-11e9-8052-279e16843755.png)
-### Circuit of the Entire System
+## 3D Modelling of Sub Systems :- 
+### Movement :- 
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/54496041-90d9ad80-4910-11e9-8174-c4e9eb18f98a.png" height=400 width=600><br>
+
+### Collecting :- 
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/54496093-38ef7680-4911-11e9-9d51-aa7ad5946a0e.png" height=400 width=600><br> 
+
+### Storing :- 
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/54496163-40fbe600-4912-11e9-908b-61b98be7677b.png" height=400 width=600><br> 
+
+### Control Unit :- 
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/54496140-05f9b280-4912-11e9-9f58-d72393642a1f.png" height=400 width=600><br>
+
+## Assembly of the 3-D Modelling of the Entire System
+### Front View :-
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/54495890-769ed000-490e-11e9-865e-083a6f2dbee4.png" height=400 width=600><br>
+
+### Rear View :- 
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/54495938-1197aa00-490f-11e9-8d27-f0c6acb3a80b.png" height=400 width=600><br>
+
+## Flow Chart of the Entire System :-
+![Flowchart](https://user-images.githubusercontent.com/44278020/54496274-705f2280-4913-11e9-91c3-d698735efd3f.png)
+## Circuit of the Entire System :-
 ![Circuit](https://user-images.githubusercontent.com/44278020/54362042-43e6a480-468e-11e9-9f10-03514f66d44c.png)
-### Bill of Materials of the Entire System
+## Bill of Materials of the Entire System :-
 |Serial.No|Part Name|Material with which the Part is Made of|Description About Part|Quantity Required|Fabrication Process|
 |--|--|--|--|--|--|
 |1.|Tube|PVC|350 mm*750 mm|2|Cutting|
