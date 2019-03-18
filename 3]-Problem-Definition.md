@@ -62,12 +62,12 @@ Brainstorming and basic literature survey helps the design team to understand th
 <p>1. Weight of the waste collected shouldn't exceed 700 grams.
 <p>2. The cost of the robot should not exceed Rs.4000-4500.
 <p>3. The project should be completed by specific time.
-<p>4. The dimensions should be approximately equal to (1.5 ft x 1 ft x 0.8 ft) because smaller robots are easy to maintain and can float on water.
+<p>4. The dimensions should be small because smaller robots are easy to maintain and can float on water.
 <p>5. It should clean radius of about 20 meters.
 <p>6. Weight of the product should be about 2.5 - 3kg's.
 
 ### Problem definition version 1.2
-### "Design a beach cleaning robot which has less human interference and has the ability to float on the surface of the water and collect leaves ,plastic,food waste etc. It should have a good battery backup, affordable and should be easy to maintain. The robot should withstand extreme condition such as load exerted by waves etc. The waste collected by the robot must not exceed 700 grams. The robot must not cost more than Rs 4500. The dimensions of the robot must approximately equal to 1.5 ft x 1 ft x 0.8 ft. The project must be completed within 3 months."
+### "Design a beach cleaning robot which has less human interference and has the ability to float on the surface of the water and collect leaves ,plastic,food waste etc. It should have a good battery backup, affordable and should be easy to maintain. The robot should withstand extreme condition such as load exerted by waves etc. The waste collected by the robot must not exceed 700 grams. The robot must not cost more than Rs 4500. The project must be completed within 3 months."
 
 ### 1.3 Identify Functions
 <p>1. The robot should be able to collect the waste floating on the water.
@@ -76,4 +76,4 @@ Brainstorming and basic literature survey helps the design team to understand th
 <p>4. It should notify when the waste container if full.
 
 ### Problem definition version 1.3
-### "Design a beach cleaning robot which has less human interference and has the ability to float on the surface of the water and collect wastes like leaves,plastic wastes,food wastes etc. It should have a good battery backup, affordable and should be easy to maintain. The robot should withstand extreme condition such as load exerted by waves etc. The waste collected by the robot must not exceed 700 grams and should not cost more than Rs 4500. The dimensions of the robot must approximately equal to 1.5 ft x 1 ft x 0.8 ft. The project must be completed within 3 months. The robot should collect the waste floating on the water and store it in the container and move as controlled by the user. The robot should notify when the waste container is full."
+### "Design a beach cleaning robot which has less human interference and has the ability to float on the surface of the water and collect wastes like leaves,plastic wastes,food wastes etc. It should have a good battery backup, affordable and should be easy to maintain. The robot should withstand extreme condition such as load exerted by waves etc. The waste collected by the robot must not exceed 700 grams and should not cost more than Rs 4500.The project must be completed within 3 months. The robot should collect the waste floating on the water and store it in the container and move as controlled by the user. The robot should notify when the waste container is full."
