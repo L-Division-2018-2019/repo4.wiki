@@ -41,5 +41,5 @@
 |14|Breadboard|---|For connections|1|---|
 |15|Piezo Buzzer|---|For Beep Sound|1|---|
 |16|Jumpers Wires|---|Connecting Wires|25|---|
-|17|Battery|---| (Around 12 V)(To be decided)| 1|--- |
+|17|Battery|---| Around 12 V, 5Ah|1|--- |
 |18|Control Box|Acrylic Sheet| 220mm * 150mm size of acrylic sheet to design the control unit box|1|Cutting and Bending
