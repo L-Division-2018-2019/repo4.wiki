@@ -32,7 +32,7 @@
 <p align="center"><img src="https://user-images.githubusercontent.com/44278020/54496163-40fbe600-4912-11e9-908b-61b98be7677b.png" height=400 width=600><br>
  
 ### Flow Chart:
-<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56459943-b434c400-63b8-11e9-9f2c-750686d65afb.png" height=700 width=600><br>
+<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56459943-b434c400-63b8-11e9-9f2c-750686d65afb.png" height=800 width=600><br>
 
 ### Circuit:
 <p align="center"><img src="https://user-images.githubusercontent.com/46986612/56459962-ffe76d80-63b8-11e9-962e-c121d9820517.png" height=400 width=600><br>
