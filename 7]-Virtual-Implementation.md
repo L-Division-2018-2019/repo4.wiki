@@ -1,0 +1,13 @@
+## 3D Modelling of Sub Systems :- 
+### Movement :- 
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/54496041-90d9ad80-4910-11e9-8174-c4e9eb18f98a.png" height=400 width=600><br>
+
+### Collecting :- 
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/54496093-38ef7680-4911-11e9-9d51-aa7ad5946a0e.png" height=400 width=600><br> 
+
+### Storing :- 
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/54496163-40fbe600-4912-11e9-908b-61b98be7677b.png" height=400 width=600><br> 
+
+### Control Unit :- 
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/54496140-05f9b280-4912-11e9-9f58-d72393642a1f.png" height=400 width=600><br>
+
