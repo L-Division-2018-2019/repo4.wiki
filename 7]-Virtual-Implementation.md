@@ -1,9 +1,11 @@
 ## 3D Modelling of Sub Systems :- 
-### Movement :- 
+## Movement :- 
 ### 3-D Model:-
 <p align="center"><img src="https://user-images.githubusercontent.com/44278020/54496041-90d9ad80-4910-11e9-8174-c4e9eb18f98a.png" height=400 width=600><br>
+
 ### Flow Chart:-
-<p align="center">
+<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56459746-d8db6c80-63b5-11e9-8972-4ad4038b99da.png" height=400 width=600><br>
+
 ### Circuit:-
 <p align="center"><img src="https://user-images.githubusercontent.com/46986612/56459648-0c1cfc00-63b4-11e9-89d5-5617d80783da.png"height=400 width=600><br>
 ### Bill of Materials:-
@@ -17,7 +19,7 @@
 <p align="center">
 ### Circuit:
 <p align="center">
-<p> ### Bill of Materials:
+### Bill of Materials:
 <p align="center">
 
 ### Storing :- 
@@ -34,9 +36,9 @@
 ### 3-D Model:
 <p align="center"><img src="https://user-images.githubusercontent.com/44278020/54496140-05f9b280-4912-11e9-9f58-d72393642a1f.png" height=400 width=600><br>
 ### Flow Chart:
-<p align="center">
+<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56459793-83538f80-63b6-11e9-8cdd-24d95dd3fe14.png" height=400 width=600><br>
 ### Circuit:
-<p align="center">
+<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56459778-45566b80-63b6-11e9-82d2-3b5fbca81b72.png" height=400 width=600><br>
 ### Bill of Materials:
 <p align="center">
 
