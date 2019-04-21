@@ -31,7 +31,7 @@
 <p align="center"><img src="https://user-images.githubusercontent.com/46986612/56459827-070d7c00-63b7-11e9-8b66-4d841737c3ae.png" height=600 width=600><br>
 
 ### Circuit:
-<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56459881-b2b6cc00-63b7-11e9-99bd-009b270c71ac.png" height=400 width=600><br> 
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/56469810-1397e000-645c-11e9-8676-8e453fddba5b.png" height=400 width=600><br> 
 
 ### Bill of Materials:
 <p align="center">
@@ -44,7 +44,7 @@
 <p align="center"><img src="https://user-images.githubusercontent.com/46986612/56459943-b434c400-63b8-11e9-9f2c-750686d65afb.png" height=800 width=600><br>
 
 ### Circuit:
-<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56459962-ffe76d80-63b8-11e9-962e-c121d9820517.png" height=400 width=600><br>
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/56474341-3d6df880-6496-11e9-8cda-32907388e1a6.png" height=400 width=600><br>
 
 ### Bill of Materials:
 <p align="center">
