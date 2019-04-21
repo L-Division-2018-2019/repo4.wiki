@@ -14,11 +14,11 @@
 |1|Pipes|PVC|350mm*75mm|2|Cutting|
 |2|Caps|PVC|80mm*20mm|4|Cutting and Bending|
 |3|L-Angle|Aluminium|1000mm*20mm|1|Cutting|
-|3|DC motor|--|300rpm|2|--|
-|4|Propellers|Plastic|--|2|--|
-|5|2-Channel Relay|--|--|2|--|
-|6|Micro Controller|--|Arduino Mega 2560|1|--|
-|7|PCB|--|--|1|Making circuit|
+|4|DC motor|--|300rpm|2|--|
+|5|Propellers|Plastic|--|2|--|
+|6|2-Channel Relay|--|--|2|--|
+|7|Micro Controller|--|Arduino Mega 2560|1|--|
+|8|Battery|--|12v|1|--|
 <p align="center">
 
 
@@ -31,10 +31,18 @@
 <p align="center"><img src="https://user-images.githubusercontent.com/46986612/56459827-070d7c00-63b7-11e9-8b66-4d841737c3ae.png" height=600 width=600><br>
 
 ### Circuit:
-<p align="center"><img src="https://user-images.githubusercontent.com/44278020/56469810-1397e000-645c-11e9-8676-8e453fddba5b.png" height=400 width=600><br> 
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/56469810-1397e000-645c-11e9-8676-8e453fddba5b.png" height=300 width=450><br> 
 
 ### Bill of Materials:
-<p align="center">
+|Sl.No|Part Name|Material with which the part is made of|Description about Part|Quantity Required|Fabrication Process|
+|--|--|--|--|--|--|
+|1|DC motor|--|60 rpm|1|--|
+|2|Single Channel Relay|--|--|1|--|
+|3|Shaft|Nylon|--|1|Cutting|
+|4|Rod|Aluminium|--|1|Cutting|
+|5|Conveyor Material|--|--|1|--|
+|6|Micro Controller|--|Arduino Mega 2560|1|--|
+|7|Battery|--|12v|1|--|
 
 ##  Sub-System 3 : Storing
 ### 3-D Model:
@@ -44,10 +52,15 @@
 <p align="center"><img src="https://user-images.githubusercontent.com/46986612/56459943-b434c400-63b8-11e9-9f2c-750686d65afb.png" height=800 width=600><br>
 
 ### Circuit:
-<p align="center"><img src="https://user-images.githubusercontent.com/44278020/56474341-3d6df880-6496-11e9-8cda-32907388e1a6.png" height=400 width=600><br>
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/56474534-c71ec580-6498-11e9-8446-e390774140c2.png" height=300 width=450><br>
 
 ### Bill of Materials:
-<p align="center">
+|Sl.No|Part Name|Material with which the part is made of|Description about Part|Quantity Required|Fabrication Process|
+|--|--|--|--|--|--|
+|1|Storage Bin|Acrylic Sheet|Box|1|Laser Cutting|
+|2|Ultrasonic Senor|--|--|1|--|
+|3|Piezo Buzzer|--|--|1|--|
+|4|Micro Controller|--|Arduino Mega 2560|1|--|
 
 ##  Sub-System 4 : Control Unit
 ### 3-D Model:
@@ -57,9 +70,19 @@
 <p align="center"><img src="https://user-images.githubusercontent.com/46986612/56459793-83538f80-63b6-11e9-8cdd-24d95dd3fe14.png" height=600 width=600><br>
 
 ### Circuit:
-<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56459778-45566b80-63b6-11e9-82d2-3b5fbca81b72.png" height=400 width=600><br>
+<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56459778-45566b80-63b6-11e9-82d2-3b5fbca81b72.png" height=300 width=450><br>
 
 ### Bill of Materials:
-<p align="center">
+|Sl.No|Part Name|Material with which the part is made of|Description about Part|Quantity Required|Fabrication Process|
+|--|--|--|--|--|--|
+|1|Control Box|Acrylic Sheet|220mm*150mm|1|Laser Cutting|
+|2|Control Lid|Acrylic Sheet|225mm*155mm|1|Laser Cutting
+|3|HC-05|--|Bluetooth Module|1|--|
+|4|IR Sensor|--|Obstacle Detection|2|--|
+|5|PCB|--|for connections|1|Soldering|
+|6|Jumphers|--|Connecting Wires|25|--|
+|7|Micro Controller|--|Arduino Mega 2560|1|--|
+
+
 
 
