@@ -3,7 +3,7 @@
 <p align="center"><img src="https://user-images.githubusercontent.com/44278020/54496041-90d9ad80-4910-11e9-8174-c4e9eb18f98a.png" height=300 width=450><br>
 
 ### Flow Chart:-
-<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56459746-d8db6c80-63b5-11e9-8972-4ad4038b99da.png" height=400 width=600><br>
+<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56459746-d8db6c80-63b5-11e9-8972-4ad4038b99da.png" height=450 width=600><br>
 
 ### Circuit:-
 <p align="center"><img src="https://user-images.githubusercontent.com/46986612/56459648-0c1cfc00-63b4-11e9-89d5-5617d80783da.png"height=300 width=450><br>
