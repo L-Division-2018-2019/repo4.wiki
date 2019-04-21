@@ -38,7 +38,7 @@
 
 ##  Sub-System 3 : Storing
 ### 3-D Model:
-<p align="center"><img src="https://user-images.githubusercontent.com/44278020/54496163-40fbe600-4912-11e9-908b-61b98be7677b.png" height=400 width=600><br>
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/54496163-40fbe600-4912-11e9-908b-61b98be7677b.png" height=300 width=450><br>
  
 ### Flow Chart:
 <p align="center"><img src="https://user-images.githubusercontent.com/46986612/56459943-b434c400-63b8-11e9-9f2c-750686d65afb.png" height=800 width=600><br>
@@ -51,7 +51,7 @@
 
 ##  Sub-System 4 : Control Unit
 ### 3-D Model:
-<p align="center"><img src="https://user-images.githubusercontent.com/44278020/54496140-05f9b280-4912-11e9-9f58-d72393642a1f.png" height=400 width=600><br>
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/54496140-05f9b280-4912-11e9-9f58-d72393642a1f.png" height=300 width=450><br>
 
 ### Flow Chart:
 <p align="center"><img src="https://user-images.githubusercontent.com/46986612/56459793-83538f80-63b6-11e9-8cdd-24d95dd3fe14.png" height=600 width=600><br>
