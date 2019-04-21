@@ -49,7 +49,7 @@
 <p align="center"><img src="https://user-images.githubusercontent.com/44278020/54496163-40fbe600-4912-11e9-908b-61b98be7677b.png" height=300 width=450><br>
  
 ### Flow Chart:
-<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56459943-b434c400-63b8-11e9-9f2c-750686d65afb.png" height=800 width=600><br>
+<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56459943-b434c400-63b8-11e9-9f2c-750686d65afb.png" height=550 width=450><br>
 
 ### Circuit:
 <p align="center"><img src="https://user-images.githubusercontent.com/44278020/56474534-c71ec580-6498-11e9-8446-e390774140c2.png" height=300 width=450><br>
