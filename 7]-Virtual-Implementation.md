@@ -1,22 +1,31 @@
-## 3D Modelling of Sub Systems :- 
-## Movement :- 
+##  Sub-System 1 : Movement
 ### 3-D Model:-
-<p align="center"><img src="https://user-images.githubusercontent.com/44278020/54496041-90d9ad80-4910-11e9-8174-c4e9eb18f98a.png" height=400 width=600><br>
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/54496041-90d9ad80-4910-11e9-8174-c4e9eb18f98a.png" height=300 width=450><br>
 
 ### Flow Chart:-
-<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56459746-d8db6c80-63b5-11e9-8972-4ad4038b99da.png" height=600 width=600><br>
+<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56459746-d8db6c80-63b5-11e9-8972-4ad4038b99da.png" height=400 width=600><br>
 
 ### Circuit:-
-<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56459648-0c1cfc00-63b4-11e9-89d5-5617d80783da.png"height=400 width=600><br>
+<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56459648-0c1cfc00-63b4-11e9-89d5-5617d80783da.png"height=300 width=450><br>
 
 ### Bill of Materials:-
+|Sl.No|Part Name|Material with which the part is made of|Description about Part|Quantity Required|Fabrication Process|
+|--|--|--|--|--|--|
+|1|Pipes|PVC|350mm*75mm|2|Cutting|
+|2|Caps|PVC|80mm*20mm|4|Cutting and Bending|
+|3|L-Angle|Aluminium|1000mm*20mm|1|Cutting|
+|3|DC motor|--|300rpm|2|--|
+|4|Propellers|Plastic|--|2|--|
+|5|2-Channel Relay|--|--|2|--|
+|6|Micro Controller|--|Arduino Mega 2560|1|--|
+|7|PCB|--|--|1|Making circuit|
 <p align="center">
 
 
 
-## Collecting :- 
+##  Sub-System 2 : Collecting
 ### 3-D Model:
-<p align="center"><img src="https://user-images.githubusercontent.com/44278020/54496093-38ef7680-4911-11e9-9d51-aa7ad5946a0e.png" height=400 width=600><br> 
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/54496093-38ef7680-4911-11e9-9d51-aa7ad5946a0e.png" height=300 width=450><br> 
 
 ### Flow Chart:
 <p align="center"><img src="https://user-images.githubusercontent.com/46986612/56459827-070d7c00-63b7-11e9-8b66-4d841737c3ae.png" height=600 width=600><br>
@@ -27,7 +36,7 @@
 ### Bill of Materials:
 <p align="center">
 
-## Storing :- 
+##  Sub-System 3 : Storing
 ### 3-D Model:
 <p align="center"><img src="https://user-images.githubusercontent.com/44278020/54496163-40fbe600-4912-11e9-908b-61b98be7677b.png" height=400 width=600><br>
  
@@ -40,7 +49,7 @@
 ### Bill of Materials:
 <p align="center">
 
-## Control Unit :- 
+##  Sub-System 4 : Control Unit
 ### 3-D Model:
 <p align="center"><img src="https://user-images.githubusercontent.com/44278020/54496140-05f9b280-4912-11e9-9f58-d72393642a1f.png" height=400 width=600><br>
 
