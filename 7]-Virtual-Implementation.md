@@ -82,6 +82,8 @@
 |5|PCB|--|for connections|1|Soldering|
 |6|Jumphers|--|Connecting Wires|25|--|
 |7|Micro Controller|--|Arduino Mega 2560|1|--|
+|8|Battery|--|12v|1|--|
+|9|Switch|--|--|1|--|
 
 
 
