@@ -4,7 +4,7 @@
 2.For fixing nuts and bolts: Drilling<p>
 
 ### Program :
-<p align="center"><img src="https://user-images.githubusercontent.com/44278020/56817638-8f7e9780-6863-11e9-9a7d-71fe2b398911.png" height=450 width=400><br>
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/56818072-89d58180-6864-11e9-8bab-70d66e5797fd.pngg" height=450 width=400><br>
 
 ### Built Model :
  
