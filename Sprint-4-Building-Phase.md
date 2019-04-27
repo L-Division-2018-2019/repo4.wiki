@@ -1,9 +1,13 @@
-# Sprint 4: Control Box(Circuit Connection)
-
-### Fabrictaion Plan:
+### Sub-System 4 : Control Box
+### Fabrication Plan :
 1.Acrylic sheet: Laser cutting<p>
 2.For fixing nuts and bolts: Drilling<p>
 
 ### Program:
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/56851423-d7b5bc80-692c-11e9-9c8f-7af702e59ac5.png" height="450" width="400">
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/56851461-38dd9000-692d-11e9-97f0-312dba2388f6.png" height="450" width="400">
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/56851467-4c88f680-692d-11e9-97e0-adfca1107084.png" height="450" width="400">
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/56851472-53b00480-692d-11e9-8f35-52b0ea7e8358.png" height="450" width="400">
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/56851474-5874b880-692d-11e9-8286-76283e570718.png" height=200" width="400">
 
 ### Built Model:
