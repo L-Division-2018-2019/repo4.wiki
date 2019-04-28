@@ -10,4 +10,4 @@
 <p align="center"><img src="https://user-images.githubusercontent.com/44278020/56590391-aa9f9c00-6604-11e9-823f-820e11376d45.png" height=450 width=500>
 
 ### Built Model :
-<photo of the built model>
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/56861717-50feef00-69c1-11e9-97ae-4b43e4cb57f6.jpg" height="450" width="800">
