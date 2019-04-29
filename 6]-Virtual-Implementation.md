@@ -1,6 +1,6 @@
 ##  Sub-System 1 : Movement
 ### 3-D Model:-
-<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56911727-3ca71900-6acb-11e9-8318-80f2ecd8b2ca.png" height=300 width=450><br>
+<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56912781-b6400680-6acd-11e9-86c8-ef30fb668c9e.png">height=300 width=450><br>
 <align="center">Fig.1:Subsystem 1: 3-D Model
 
 ### Flow Chart:-
