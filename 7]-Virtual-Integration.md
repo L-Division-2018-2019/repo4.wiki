@@ -1,14 +1,20 @@
 ## Assembly of the 3-D Modelling of the Entire System
 ### Front View :-
 <p align="center"><img src="https://user-images.githubusercontent.com/46986612/56915495-45e8b380-6ad4-11e9-8643-2636931b9d48.png" height=400 width=600><br>
+<align="center">Fig.1:3-D Model of the Entire System(Front View)
 
 ### Rear View :- 
 <p align="center"><img src="https://user-images.githubusercontent.com/44278020/54495938-1197aa00-490f-11e9-8d27-f0c6acb3a80b.png" height=400 width=600><br>
+<align="center">Fig.2:3-D Model of the Entire System(Rear View)
 
 ## Flow Chart of the Entire System :-
-![Flowchart](https://user-images.githubusercontent.com/44278020/54496274-705f2280-4913-11e9-91c3-d698735efd3f.png)
+![Flowchart](https://user-images.githubusercontent.com/44278020/54496274-705f2280-4913-11e9-91c3-d698735efd3f.png)<br>
+<p align="center">Fig.3:Flow Chart of the Entire System
+
 ## Circuit of the Entire System :-
-![Circuit](https://user-images.githubusercontent.com/46986612/56914419-b04c2480-6ad1-11e9-9b86-7843b8d8a727.png)
+![Circuit](https://user-images.githubusercontent.com/46986612/56914419-b04c2480-6ad1-11e9-9b86-7843b8d8a727.png)<br>
+<p align="center">Fig.4:Circuit of the Entire System
+
 ## Bill of Materials of the Entire System :-
 |Serial.No|Part Name|Material with which the Part is Made of|Description About Part|Quantity Required|Fabrication Process|
 |--|--|--|--|--|--|
