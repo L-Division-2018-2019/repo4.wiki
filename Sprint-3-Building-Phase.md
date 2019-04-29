@@ -1,4 +1,4 @@
-### Sub-System 2 : Storing
+### Sub-System 3 : Storing
 ### Fabrication Plan :
 1.Acrylic sheet: Laser cutting<p>
 2.For nuts and bolts: Drilling<p>
@@ -9,3 +9,4 @@
 ### Built Model :
 
 <p align="center"><img src="https://user-images.githubusercontent.com/44278020/56863497-6df0ed80-69d4-11e9-8055-71aa1d7218ea.jpg" height=450 width=600><br>
+<p align="center">Fig.1:Subsystem 3:Waste Container
