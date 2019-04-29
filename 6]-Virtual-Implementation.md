@@ -1,12 +1,11 @@
 ##  Sub-System 1 : Movement
 ### 3-D Model:-
-<p align="center"><img src="https://user-images.githubusercontent.com/44278020/54496041-90d9ad80-4910-11e9-8174-c4e9eb18f98a.png" height=300 width=450><br>
-
+<p align="center"><img src=https://user-images.githubusercontent.com/46986612/56911727-3ca71900-6acb-11e9-8318-80f2ecd8b2ca.png" height=300 width=450><br>
 ### Flow Chart:-
 <p align="center"><img src="https://user-images.githubusercontent.com/46986612/56459746-d8db6c80-63b5-11e9-8972-4ad4038b99da.png" height=450 width=600><br>
 
 ### Circuit:-
-<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56459648-0c1cfc00-63b4-11e9-89d5-5617d80783da.png"height=300 width=450><br>
+<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56910919-4b8ccc00-6ac9-11e9-9dde-c56b428050d2.png" height=300 width=450><br>
 
 ### Bill of Materials:-
 |Sl.No|Part Name|Material with which the part is made of|Description about Part|Quantity Required|Fabrication Process|
