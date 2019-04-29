@@ -9,5 +9,6 @@
 
 ### Built Model :
 <p align="center"><img src="https://user-images.githubusercontent.com/44278020/56863792-5582d200-69d8-11e9-8b48-fc59b0396aeb.jpg" height=700 width=650><br>
+<p align="center">Fig.1:Subsystem 2:Conveyor Belt
 <p align="center"><img src="https://user-images.githubusercontent.com/44278020/56863794-5c114980-69d8-11e9-8efc-0d37e208d2d2.jpg" height=700 width=650><br>
- 
+<p align="center">Fig.2:Subsystem 2:Conveyor Belt
