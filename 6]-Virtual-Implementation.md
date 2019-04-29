@@ -86,7 +86,7 @@
 <align="center">Fig.11:Subsystem 4: Flow Chart
 
 ### Circuit:
-<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56459778-45566b80-63b6-11e9-82d2-3b5fbca81b72.png" height=300 width=450><br>
+<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56914419-b04c2480-6ad1-11e9-9b86-7843b8d8a727.png" height=400 width=550><br>
 <align="center">Fig.12:Subsystem 4: Circuit 
 
 
@@ -95,10 +95,10 @@
 |--|--|--|--|--|--|
 |1|Control Box|Acrylic Sheet|220mm*150mm|1|Laser Cutting|
 |2|Control Lid|Acrylic Sheet|225mm*155mm|1|Laser Cutting
-|3|HC-05|--|Bluetooth Module|1|--|
-|4|IR Sensor|--|Obstacle Detection|2|--|
-|5|PCB|--|for connections|1|Soldering|
-|6|Jumphers|--|Connecting Wires|25|--|
+|3|HC-05|--|-----|1|--|
+|4|IR Sensor|--|---|2|--|
+|5|PCB|--|-----|1|Soldering|
+|6|Jumphers|--|----|25|--|
 |7|Micro Controller|--|Arduino Mega 2560|1|--|
 |8|Battery|--|12v|1|--|
 |9|Switch|--|--|1|--|
