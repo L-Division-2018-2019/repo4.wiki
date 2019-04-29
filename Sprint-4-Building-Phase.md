@@ -12,4 +12,6 @@
 
 ### Built Model:
 <p align="center"><img src="https://user-images.githubusercontent.com/44278020/56864246-d395a780-69dd-11e9-881a-8451a262ae91.jpg" height="500" width="800">
+<p align="center">Fig.1:Subsystem 4:Control Unit
 <p align="center"><img src="https://user-images.githubusercontent.com/44278020/56863500-70ebde00-69d4-11e9-819f-4105ab0bec71.jpg" height="500" width="800">
+<p align="center">Fig.2:Subsystem 4:Control Unit
