@@ -12,7 +12,7 @@
 <p align="center">Fig.3:Flow Chart of the Entire System
 
 ## Circuit of the Entire System :-
-![Circuit](https://user-images.githubusercontent.com/46986612/56914419-b04c2480-6ad1-11e9-9b86-7843b8d8a727.png)<br>
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/57194850-45836900-6f69-11e9-9a9e-07ab5dda632c.png" height=500 width=800><br>
 <p align="center">Fig.4:Circuit of the Entire System
 
 ## Bill of Materials of the Entire System :-
