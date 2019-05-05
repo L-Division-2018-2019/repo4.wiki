@@ -4,3 +4,5 @@ due to pollution. It is the lakes and rivers which are getting polluted day by d
 
 ### About the solution:
 We designed a Bot named B-BOT, which is controlled by Bluetooth via phone which makes it easier to use and operate. It collects all the waste floating on water with the help of conveyor belt and stores it in a storage bin provided. The robot is built in order to ensure that the water remains clean. It can be used to clean small ponds and lakes. Since, it is completely Eco-friendly it will not harm the aquatic life and completely reliable. Looking forward about the future aspect of our Prototype we think it can be made into real working models which can be used to clean the water bodies on large scale and would stand completely reliable.
+
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/57198750-146c5e00-6f94-11e9-9366-3515ebb245f1.jpg" height=350 width=600>
