@@ -79,7 +79,7 @@
 
 ## The Best Concept Selected :
 ### Design No : 3
-<p align="center"><img src="https://user-images.githubusercontent.com/44278020/52873438-049f6380-3175-11e9-98d0-cfa9dc4f5539.jpg" height="500" width="700">
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/57194219-cd657500-6f61-11e9-9847-e26ac38a9f45.jpg" height="500" width="700">
 
 ## Clustering of Sub-function and Functions into Subsystem in glass box :
 ![](https://user-images.githubusercontent.com/46986612/54295023-4be40d00-45d8-11e9-8820-e28b96bd17bd.png)
