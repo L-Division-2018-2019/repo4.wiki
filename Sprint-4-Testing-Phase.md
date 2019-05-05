@@ -1,6 +1,6 @@
 # Test Report:
 The circuit is perfectly working.
-The robot can be controlled properly.
-<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56865295-12315f00-69ea-11e9-862c-b82905b6fd77.png" height=450 width=500>
-<p align="center">Fig:Testing the System in Water
+Each and every electronic component is working.
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/57195578-0f96b280-6f72-11e9-8899-da3d436916b2.jpg" height=450 width=700>
+<p align="center">Fig:Testing the Circuit
 
