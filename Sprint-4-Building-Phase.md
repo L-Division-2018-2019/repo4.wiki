@@ -11,7 +11,7 @@
 <p align="center"><img src="https://user-images.githubusercontent.com/44278020/56851474-5874b880-692d-11e9-8286-76283e570718.png" height=200" width="400">
 
 ### Built Model:
-<p align="center"><img src="https://user-images.githubusercontent.com/44278020/57195578-0f96b280-6f72-11e9-8899-da3d436916b2.jpg" height="500" width="800">
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/57195576-0d345880-6f72-11e9-8eda-0d1bb57f7976.jpg" height="500" width="800">
 <p align="center">Fig.1:Subsystem 4:Control Unit
 <p align="center"><img src="https://user-images.githubusercontent.com/44278020/57195679-fcd0ad80-6f72-11e9-9a46-82030ba1c425.jpg" height="500" width="800">
 <p align="center">Fig.2:Subsystem 4:Control Unit
