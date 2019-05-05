@@ -1,6 +1,6 @@
 ##  Sub-System 1 : Movement
 ### 3-D Model:-
-<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56913179-93fab880-6ace-11e9-8afd-8b41b27471f6.png" height=300 width=450>
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/57194255-79a75b80-6f62-11e9-912e-bb2b10eed23f.png" height=300 width=450>
 <p align="center">Fig.1:Subsystem 1: 3-D Model
 
 ### Flow Chart:-
@@ -9,7 +9,7 @@
 
 
 ### Circuit:-
-<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56910919-4b8ccc00-6ac9-11e9-9dde-c56b428050d2.png" height=300 width=450><br>
+<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56910919-4b8ccc00-6ac9-11e9-9dde-c56b428050d2.png" height=300 width=600><br>
 <align="center">Fig.3:Subsystem 1:Circuit
 
 
@@ -30,7 +30,7 @@
 
 ##  Sub-System 2 : Collecting
 ### 3-D Model:
-<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56912781-b6400680-6acd-11e9-86c8-ef30fb668c9e.png"height=300 width=450><br> 
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/57194260-888e0e00-6f62-11e9-954b-8a6113b8d8d6.png" height=300 width=450><br> 
 <align="center">Fig.4:Subsystem 2: 3-D Model
 
 ### Flow Chart:
@@ -38,7 +38,7 @@
 <align="center">Fig.5:Subsystem 2: Flow Chart
 
 ### Circuit:
-<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56913490-66fad580-6acf-11e9-9bcb-bbe3467ccb2e.png"height=300 width=450><br> 
+<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56913490-66fad580-6acf-11e9-9bcb-bbe3467ccb2e.png" height=300 width=600><br> 
 <align="center">Fig.6:Subsystem 2: Circuit
 
 
@@ -64,7 +64,7 @@
 <align="center">Fig.8:Subsystem 3: Flow Chart 
 
 ### Circuit:
-<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56913752-189a0680-6ad0-11e9-8b86-38211503402e.png" height=300 width=450><br>
+<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56913752-189a0680-6ad0-11e9-8b86-38211503402e.png" height=300 width=600><br>
 <align="center">Fig.9:Subsystem 3: Circuit
 
 ### Bill of Materials:
@@ -86,7 +86,7 @@
 <align="center">Fig.11:Subsystem 4: Flow Chart
 
 ### Circuit:
-<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56914419-b04c2480-6ad1-11e9-9b86-7843b8d8a727.png" height=400 width=550><br>
+<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56914419-b04c2480-6ad1-11e9-9b86-7843b8d8a727.png" height=400 width=650><br>
 <align="center">Fig.12:Subsystem 4: Circuit 
 
 
