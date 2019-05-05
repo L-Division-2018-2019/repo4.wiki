@@ -35,7 +35,7 @@
 <p align="center"><img src="https://user-images.githubusercontent.com/44278020/52873434-02d5a000-3175-11e9-8994-d9ff189331e2.jpg">
 
 ## Concept Design [3] :
-<p align="center"><img src="https://user-images.githubusercontent.com/44278020/52873438-049f6380-3175-11e9-98d0-cfa9dc4f5539.jpg">
+<p align="center"><img src="https://user-images.githubusercontent.com/44278020/57194219-cd657500-6f61-11e9-9847-e26ac38a9f45.jpg">
 
 ## Concept Design [4] :
 <p align="center"><img src="https://user-images.githubusercontent.com/44278020/52873439-049f6380-3175-11e9-87ee-a23e1a9757c5.jpg">
