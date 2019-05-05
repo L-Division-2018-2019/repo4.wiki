@@ -86,7 +86,7 @@
 <align="center">Fig.11:Subsystem 4: Flow Chart
 
 ### Circuit:
-<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56914419-b04c2480-6ad1-11e9-9b86-7843b8d8a727.png" height=400 width=650><br>
+<p align="center"><img src="https://user-images.githubusercontent.com/46986612/56914419-b04c2480-6ad1-11e9-9b86-7843b8d8a727.png" height=500 width=800><br>
 <align="center">Fig.12:Subsystem 4: Circuit 
 
 
