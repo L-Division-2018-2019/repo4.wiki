@@ -12,4 +12,4 @@
 
 ### Built Model :
 <p align="center"><img src="https://user-images.githubusercontent.com/44278020/57195128-a2345300-6f6c-11e9-8517-025944791634.jpg" height="450" width="650">
-<p align="center">Subsystem 1:Movement
+<p align="center">Fig 1:Subsystem 1:Movement
