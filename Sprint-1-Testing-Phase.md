@@ -4,7 +4,7 @@
 |1|App sends 1|Place in Water and switch it on|Bot Should move forward|Bot moves Forward|Pass|
 |2|App sends 3|Place in Water and switch it on|Bot Should move Left Direction|Bot moves Left|Pass|
 |3|App sends 4|Place in Water and switch it on|Bot Should move Right Direction|Bot moves Right|Pass|
-p align="center">"Working"
+<p align="center">"Working"
 <p align="center"><img src="https://user-images.githubusercontent.com/44278020/57196092-1d9b0200-6f77-11e9-8393-3bf5526c0d6c.png" height=350 width=600>
 <p align="center">Fig.Testing of System in Water 
 
