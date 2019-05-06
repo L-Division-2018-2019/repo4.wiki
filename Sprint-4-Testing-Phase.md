@@ -1,7 +1,7 @@
 # Test Report:
 |Functions|Planned inputs for the function|Test procedure for checking function|Expected output for the function|Actual outputs after testing|Pass/Fail|
 |--|--|--|--|--|--|
-|Work as Directed|Inputs through MIT App|Arduino turned on|Every component should respond accordingly|Every component is responding accordingly|Pass|
+|Work as directed|Inputs through MIT Inventor app|Arduino turned on|Every component should respond accordingly|Every component is responding accordingly|Pass|
 
 <p>The circuit is perfectly working.
 Each and every electronic component is working.
